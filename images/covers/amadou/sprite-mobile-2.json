@@ -1,0 +1,36 @@
+{"frames": {
+
+"Ombre 1.png":
+{
+	"frame": {"x":530,"y":343,"w":312,"h":312},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":312,"h":312},
+	"sourceSize": {"w":312,"h":312}
+},
+"Rond 2.png":
+{
+	"frame": {"x":530,"y":2,"w":339,"h":339},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":339,"h":339},
+	"sourceSize": {"w":339,"h":339}
+},
+"light-3.png":
+{
+	"frame": {"x":2,"y":2,"w":526,"h":532},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":3,"w":526,"h":532},
+	"sourceSize": {"w":564,"h":540}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/amadou/sprite-mobile-2.png",
+	"format": "RGBA8888",
+	"size": {"w":871,"h":657},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:083da83eaa784282b618d6c63d93a5c4:5f6cb5d78581c401669881e8cd8e95b2:a7307fdb2af6adb7aa305fbc29671c4d$"
+}
+}

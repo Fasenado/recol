@@ -1,0 +1,52 @@
+{"frames": {
+
+"normal_eyebrow.png":
+{
+	"frame": {"x":2,"y":21,"w":21,"h":8},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":21,"h":8},
+	"sourceSize": {"w":21,"h":8}
+},
+"normal_eyes.png":
+{
+	"frame": {"x":2,"y":2,"w":46,"h":17},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":46,"h":17},
+	"sourceSize": {"w":46,"h":17}
+},
+"woman_eyebrow_left.png":
+{
+	"frame": {"x":70,"y":17,"w":25,"h":12},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":25,"h":12},
+	"sourceSize": {"w":25,"h":12}
+},
+"woman_eyebrow_right.png":
+{
+	"frame": {"x":50,"y":2,"w":18,"h":14},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":18,"h":14},
+	"sourceSize": {"w":18,"h":14}
+},
+"woman_eyes.png":
+{
+	"frame": {"x":70,"y":2,"w":47,"h":13},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":47,"h":13},
+	"sourceSize": {"w":47,"h":13}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/global_sprite.png",
+	"format": "RGBA8888",
+	"size": {"w":119,"h":31},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:68d9ecf1a407c5a3f9dec94b2f36e2ed:d2166a97b3b06f9468d90dc8b5d11116:ae4244cb864d2948037c133f3f596e81$"
+}
+}

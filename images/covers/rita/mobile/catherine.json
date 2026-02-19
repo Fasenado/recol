@@ -1,0 +1,252 @@
+{"frames": {
+
+"catherine_0000_nez.png":
+{
+	"frame": {"x":261,"y":363,"w":45,"h":103},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":45,"h":103},
+	"sourceSize": {"w":45,"h":103}
+},
+"catherine_0001_front.png":
+{
+	"frame": {"x":308,"y":2,"w":131,"h":71},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":131,"h":71},
+	"sourceSize": {"w":131,"h":71}
+},
+"catherine_0002_joue.png":
+{
+	"frame": {"x":370,"y":147,"w":122,"h":65},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":65},
+	"sourceSize": {"w":122,"h":65}
+},
+"catherine_0003_contouroeil2.png":
+{
+	"frame": {"x":76,"y":460,"w":52,"h":31},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":31},
+	"sourceSize": {"w":52,"h":31}
+},
+"catherine_0004_blanc2.png":
+{
+	"frame": {"x":2,"y":502,"w":3,"h":3},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":3,"h":3},
+	"sourceSize": {"w":3,"h":3}
+},
+"catherine_0005_oeil2.png":
+{
+	"frame": {"x":109,"y":493,"w":15,"h":13},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":15,"h":13},
+	"sourceSize": {"w":15,"h":13}
+},
+"catherine_0006_fond2.png":
+{
+	"frame": {"x":164,"y":488,"w":32,"h":19},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":19},
+	"sourceSize": {"w":32,"h":19}
+},
+"catherine_0007_contouroeil.png":
+{
+	"frame": {"x":44,"y":460,"w":30,"h":32},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":32},
+	"sourceSize": {"w":30,"h":32}
+},
+"catherine_0008_blanc.png":
+{
+	"frame": {"x":2,"y":507,"w":2,"h":2},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":2,"h":2},
+	"sourceSize": {"w":2,"h":2}
+},
+"catherine_0009_oeil.png":
+{
+	"frame": {"x":126,"y":493,"w":12,"h":10},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":12,"h":10},
+	"sourceSize": {"w":12,"h":10}
+},
+"catherine_0010_fond.png":
+{
+	"frame": {"x":112,"y":185,"w":23,"h":19},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":19},
+	"sourceSize": {"w":23,"h":19}
+},
+"catherine_0011_cheveux1.png":
+{
+	"frame": {"x":2,"y":234,"w":141,"h":224},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":141,"h":224},
+	"sourceSize": {"w":141,"h":224}
+},
+"catherine_0012_oreille.png":
+{
+	"frame": {"x":280,"y":2,"w":26,"h":61},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":26,"h":61},
+	"sourceSize": {"w":26,"h":62}
+},
+"catherine_0013_menton.png":
+{
+	"frame": {"x":130,"y":460,"w":43,"h":26},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":43,"h":26},
+	"sourceSize": {"w":43,"h":26}
+},
+"catherine_0014_bouche.png":
+{
+	"frame": {"x":145,"y":363,"w":114,"h":92},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":114,"h":92},
+	"sourceSize": {"w":114,"h":92}
+},
+"catherine_0015_dents.png":
+{
+	"frame": {"x":63,"y":494,"w":44,"h":14},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":44,"h":14},
+	"sourceSize": {"w":44,"h":14}
+},
+"catherine_0016_bielle.png":
+{
+	"frame": {"x":370,"y":75,"w":35,"h":63},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":35,"h":63},
+	"sourceSize": {"w":35,"h":63}
+},
+"catherine_0017_rouage1.png":
+{
+	"frame": {"x":2,"y":460,"w":40,"h":40},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":40,"h":40},
+	"sourceSize": {"w":40,"h":40}
+},
+"catherine_0018_rouage2.png":
+{
+	"frame": {"x":140,"y":488,"w":22,"h":22},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":22,"h":22},
+	"sourceSize": {"w":22,"h":22}
+},
+"catherine_0019_fondvisage.png":
+{
+	"frame": {"x":145,"y":185,"w":133,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":176},
+	"sourceSize": {"w":133,"h":176}
+},
+"catherine_0020_cheveux2.png":
+{
+	"frame": {"x":2,"y":2,"w":108,"h":230},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":108,"h":230},
+	"sourceSize": {"w":108,"h":230}
+},
+"catherine_0021_vis.png":
+{
+	"frame": {"x":44,"y":494,"w":17,"h":15},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":17,"h":15},
+	"sourceSize": {"w":17,"h":15}
+},
+"catherine_0022_roue.png":
+{
+	"frame": {"x":280,"y":245,"w":79,"h":74},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":79,"h":74},
+	"sourceSize": {"w":79,"h":74}
+},
+"catherine_0023_sousroue.png":
+{
+	"frame": {"x":254,"y":75,"w":114,"h":99},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":114,"h":99},
+	"sourceSize": {"w":114,"h":99}
+},
+"catherine_0024_armure1.png":
+{
+	"frame": {"x":441,"y":67,"w":68,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":78},
+	"sourceSize": {"w":68,"h":78}
+},
+"catherine_0025_armure3.png":
+{
+	"frame": {"x":363,"y":214,"w":91,"h":62},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":62},
+	"sourceSize": {"w":91,"h":62}
+},
+"catherine_0026_armure2.png":
+{
+	"frame": {"x":112,"y":2,"w":140,"h":181},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":140,"h":181},
+	"sourceSize": {"w":140,"h":181}
+},
+"catherine_0027_cou3.png":
+{
+	"frame": {"x":280,"y":176,"w":81,"h":67},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":81,"h":67},
+	"sourceSize": {"w":81,"h":67}
+},
+"catherine_0028_cou2.png":
+{
+	"frame": {"x":361,"y":278,"w":78,"h":69},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":78,"h":69},
+	"sourceSize": {"w":78,"h":69}
+},
+"catherine_0029_cou1.png":
+{
+	"frame": {"x":441,"y":2,"w":69,"h":63},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":69,"h":63},
+	"sourceSize": {"w":69,"h":63}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/rita/mobile/catherine.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":512},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:de92a4e92742184ba80e78acf80e346d:42bde9f8f0561e615dfb7c61cc285db5:8fbd101810b80ff4af6850c70e7ed6c2$"
+}
+}

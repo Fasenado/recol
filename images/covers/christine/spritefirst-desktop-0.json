@@ -1,0 +1,52 @@
+{"frames": {
+
+"Bouquet Anim_00000.png":
+{
+	"frame": {"x":2,"y":2,"w":299,"h":282},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":43,"w":299,"h":282},
+	"sourceSize": {"w":310,"h":326}
+},
+"CheveuxBack_00000.png":
+{
+	"frame": {"x":303,"y":198,"w":159,"h":182},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":6,"w":159,"h":182},
+	"sourceSize": {"w":235,"h":271}
+},
+"CheveuxFront_00000.png":
+{
+	"frame": {"x":303,"y":2,"w":198,"h":194},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":66,"w":198,"h":194},
+	"sourceSize": {"w":235,"h":271}
+},
+"Fils1_00000.png":
+{
+	"frame": {"x":2,"y":286,"w":72,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":72,"h":82},
+	"sourceSize": {"w":72,"h":82}
+},
+"Fils2_00000.png":
+{
+	"frame": {"x":76,"y":286,"w":101,"h":74},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":101,"h":74},
+	"sourceSize": {"w":121,"h":74}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/spritefirst-desktop-0.png",
+	"format": "RGBA8888",
+	"size": {"w":503,"h":382},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:34e0373befa05e841b381b68a5b9eca3:4ea3f4178760a54ef7f8a54860439423:91431909132b29e1c60b29cd9e55100b$"
+}
+}

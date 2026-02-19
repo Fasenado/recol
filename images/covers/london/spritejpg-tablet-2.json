@@ -1,0 +1,172 @@
+{"frames": {
+
+"LumièreJPG2_00130.jpg":
+{
+	"frame": {"x":2,"y":2,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00131.jpg":
+{
+	"frame": {"x":402,"y":2,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00132.jpg":
+{
+	"frame": {"x":802,"y":2,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00133.jpg":
+{
+	"frame": {"x":1202,"y":2,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00134.jpg":
+{
+	"frame": {"x":2,"y":157,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00135.jpg":
+{
+	"frame": {"x":402,"y":157,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00136.jpg":
+{
+	"frame": {"x":802,"y":157,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00137.jpg":
+{
+	"frame": {"x":1202,"y":157,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00138.jpg":
+{
+	"frame": {"x":2,"y":312,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00139.jpg":
+{
+	"frame": {"x":402,"y":312,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00140.jpg":
+{
+	"frame": {"x":802,"y":312,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00141.jpg":
+{
+	"frame": {"x":1202,"y":312,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00142.jpg":
+{
+	"frame": {"x":2,"y":467,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00143.jpg":
+{
+	"frame": {"x":402,"y":467,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00144.jpg":
+{
+	"frame": {"x":802,"y":467,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00145.jpg":
+{
+	"frame": {"x":1202,"y":467,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00146.jpg":
+{
+	"frame": {"x":2,"y":622,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00147.jpg":
+{
+	"frame": {"x":402,"y":622,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00148.jpg":
+{
+	"frame": {"x":802,"y":622,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+},
+"LumièreJPG2_00149.jpg":
+{
+	"frame": {"x":1202,"y":622,"w":398,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":153},
+	"sourceSize": {"w":398,"h":153}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/london/spritejpg-tablet-2.jpg",
+	"format": "RGB888",
+	"size": {"w":1602,"h":777},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:473f83730394d0f169ee9169e8b20212:d281248d726cba3791f618563fbb4b8c:731a0ac768e1eff16940904e414daf04$"
+}
+}

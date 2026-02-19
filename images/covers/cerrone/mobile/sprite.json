@@ -1,0 +1,68 @@
+{"frames": {
+
+"fond-poitrine.jpg":
+{
+	"frame": {"x":2,"y":544,"w":287,"h":440},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":287,"h":440},
+	"sourceSize": {"w":287,"h":440}
+},
+"mask.png":
+{
+	"frame": {"x":2,"y":2,"w":500,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":500,"h":540},
+	"sourceSize": {"w":500,"h":540}
+},
+"sein-droit.png":
+{
+	"frame": {"x":291,"y":886,"w":133,"h":296},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":154,"y":85,"w":133,"h":296},
+	"sourceSize": {"w":287,"h":440}
+},
+"sein-gauche.png":
+{
+	"frame": {"x":291,"y":544,"w":150,"h":340},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":51,"w":150,"h":340},
+	"sourceSize": {"w":287,"h":440}
+},
+"tirette1.png":
+{
+	"frame": {"x":443,"y":581,"w":10,"h":35},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":10,"h":35},
+	"sourceSize": {"w":30,"h":80}
+},
+"tirette2.png":
+{
+	"frame": {"x":473,"y":544,"w":20,"h":55},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":20,"w":20,"h":55},
+	"sourceSize": {"w":30,"h":80}
+},
+"tirette3.png":
+{
+	"frame": {"x":443,"y":544,"w":28,"h":35},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":28,"h":35},
+	"sourceSize": {"w":30,"h":80}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/cerrone/mobile/sprite.png",
+	"format": "RGBA8888",
+	"size": {"w":504,"h":1184},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:74ef35d79e6c75de1adbadbd94f2e43f:14c778e58d7e072a1aefdf99af238779:6ebe626458dfd696d56eaf7847d8727a$"
+}
+}

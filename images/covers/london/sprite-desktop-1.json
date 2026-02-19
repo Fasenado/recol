@@ -1,0 +1,52 @@
+{"frames": {
+
+"Mec1.png":
+{
+	"frame": {"x":852,"y":1084,"w":468,"h":682},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":468,"h":682},
+	"sourceSize": {"w":468,"h":682}
+},
+"Mec1_Ombre.png":
+{
+	"frame": {"x":1322,"y":1084,"w":495,"h":658},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":495,"h":658},
+	"sourceSize": {"w":495,"h":658}
+},
+"Mec2.png":
+{
+	"frame": {"x":2,"y":1084,"w":413,"h":733},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":413,"h":733},
+	"sourceSize": {"w":413,"h":733}
+},
+"Mec2_Ombre.png":
+{
+	"frame": {"x":417,"y":1084,"w":433,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":433,"h":722},
+	"sourceSize": {"w":433,"h":722}
+},
+"vignettage2.png":
+{
+	"frame": {"x":2,"y":2,"w":1920,"h":1080},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1920,"h":1080},
+	"sourceSize": {"w":1920,"h":1080}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/london/sprite-desktop-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:344a6bf7e97f9fe1fdf7fd5907556870:614db6ea2e9dc37a83c6d93a62256000:1521a68562e41e2de65193c7c7122c6a$"
+}
+}

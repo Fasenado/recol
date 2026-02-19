@@ -1,0 +1,36 @@
+{"frames": {
+
+"wiggle_6.jpg":
+{
+	"frame": {"x":2,"y":2,"w":570,"h":832},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":570,"h":832},
+	"sourceSize": {"w":570,"h":832}
+},
+"wiggle_7.jpg":
+{
+	"frame": {"x":574,"y":2,"w":570,"h":832},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":570,"h":832},
+	"sourceSize": {"w":570,"h":832}
+},
+"wiggle_8.jpg":
+{
+	"frame": {"x":1146,"y":2,"w":570,"h":832},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":570,"h":832},
+	"sourceSize": {"w":570,"h":832}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/justice/spritejpg-desktop-1.jpg",
+	"format": "RGB888",
+	"size": {"w":2048,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:527d158ff094da18221edc9550bfb11d:78d17bfae16315f58c17e80cc9a039ad:1226823bf5dfc0157215838d47554942$"
+}
+}

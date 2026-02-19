@@ -1,0 +1,68 @@
+{"frames": {
+
+"AmadouMariamProfil.png":
+{
+	"frame": {"x":754,"y":2,"w":596,"h":760},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":596,"h":760},
+	"sourceSize": {"w":596,"h":762}
+},
+"Lumiere.png":
+{
+	"frame": {"x":2,"y":2,"w":750,"h":750},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":750,"h":750},
+	"sourceSize": {"w":750,"h":750}
+},
+"Ombre 1.png":
+{
+	"frame": {"x":1447,"y":568,"w":519,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":519,"h":519},
+	"sourceSize": {"w":519,"h":519}
+},
+"Ombre 2.png":
+{
+	"frame": {"x":736,"y":764,"w":709,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":709,"h":709},
+	"sourceSize": {"w":709,"h":709}
+},
+"Rond 1.png":
+{
+	"frame": {"x":1447,"y":1089,"w":441,"h":441},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":441,"h":441},
+	"sourceSize": {"w":441,"h":441}
+},
+"Rond 2.png":
+{
+	"frame": {"x":1352,"y":2,"w":564,"h":564},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":564,"h":564},
+	"sourceSize": {"w":564,"h":564}
+},
+"Rond 3.png":
+{
+	"frame": {"x":2,"y":754,"w":732,"h":732},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":732,"h":732},
+	"sourceSize": {"w":732,"h":732}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/amadou/sprite-tablet-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1968,"h":1532},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:083da83eaa784282b618d6c63d93a5c4:5f6cb5d78581c401669881e8cd8e95b2:a7307fdb2af6adb7aa305fbc29671c4d$"
+}
+}

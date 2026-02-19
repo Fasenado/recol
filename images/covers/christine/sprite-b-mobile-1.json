@@ -1,0 +1,44 @@
+{"frames": {
+
+"light-blue.png":
+{
+	"frame": {"x":2,"y":2,"w":380,"h":383},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":380,"h":383},
+	"sourceSize": {"w":386,"h":385}
+},
+"light-brown.png":
+{
+	"frame": {"x":2,"y":387,"w":380,"h":383},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":380,"h":383},
+	"sourceSize": {"w":386,"h":385}
+},
+"light-pink-1.png":
+{
+	"frame": {"x":384,"y":2,"w":380,"h":383},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":380,"h":383},
+	"sourceSize": {"w":386,"h":385}
+},
+"light-red.png":
+{
+	"frame": {"x":384,"y":387,"w":380,"h":383},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":380,"h":383},
+	"sourceSize": {"w":386,"h":385}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/sprite-b-mobile-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:bbc45dc36952f9331bbece9487005117:32a5f6193e03bd45773430de6b894d34:014ac66c11005c05aa0487fcf71d350e$"
+}
+}

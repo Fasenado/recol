@@ -1,0 +1,180 @@
+{"frames": {
+
+"normal_rightarm_00000.png":
+{
+	"frame": {"x":73,"y":662,"w":1,"h":1},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":1,"h":1},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00001.png":
+{
+	"frame": {"x":113,"y":675,"w":3,"h":3},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":36,"y":14,"w":3,"h":3},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00002.png":
+{
+	"frame": {"x":42,"y":725,"w":11,"h":19},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":30,"y":7,"w":11,"h":19},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00003.png":
+{
+	"frame": {"x":42,"y":662,"w":29,"h":61},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":24,"y":3,"w":29,"h":61},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00004.png":
+{
+	"frame": {"x":74,"y":848,"w":33,"h":84},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":1,"w":33,"h":84},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00005.png":
+{
+	"frame": {"x":43,"y":557,"w":31,"h":103},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":1,"w":31,"h":103},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00006.png":
+{
+	"frame": {"x":76,"y":537,"w":44,"h":136},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":2,"w":44,"h":136},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00007.png":
+{
+	"frame": {"x":76,"y":375,"w":44,"h":160},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":2,"w":44,"h":160},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00008.png":
+{
+	"frame": {"x":74,"y":675,"w":37,"h":171},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":2,"w":37,"h":171},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00009.png":
+{
+	"frame": {"x":41,"y":746,"w":31,"h":177},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":2,"w":31,"h":177},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00010.png":
+{
+	"frame": {"x":43,"y":374,"w":31,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":2,"w":31,"h":181},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00011.png":
+{
+	"frame": {"x":85,"y":2,"w":34,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":2,"w":34,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00012.png":
+{
+	"frame": {"x":84,"y":188,"w":36,"h":185},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":2,"w":36,"h":185},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00013.png":
+{
+	"frame": {"x":44,"y":2,"w":39,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":39,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00014.png":
+{
+	"frame": {"x":2,"y":2,"w":40,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":40,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00015.png":
+{
+	"frame": {"x":2,"y":188,"w":40,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":40,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00016.png":
+{
+	"frame": {"x":2,"y":374,"w":39,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":39,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00017.png":
+{
+	"frame": {"x":44,"y":188,"w":38,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":38,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00018.png":
+{
+	"frame": {"x":2,"y":560,"w":38,"h":184},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":38,"h":184},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00019.png":
+{
+	"frame": {"x":2,"y":746,"w":37,"h":185},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":37,"h":185},
+	"sourceSize": {"w":63,"h":188}
+},
+"normal_rightarm_00020.png":
+{
+	"frame": {"x":2,"y":746,"w":37,"h":185},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":37,"h":185},
+	"sourceSize": {"w":63,"h":188}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/mobile/normal_rightarm.png",
+	"format": "RGBA8888",
+	"size": {"w":122,"h":934},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:5f33f36ce140d32dc6baaf590b1a2793:909bab795e079e72e57471b3517c4804:10f6c9018df417de5eacee7425e84463$"
+}
+}

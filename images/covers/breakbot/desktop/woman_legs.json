@@ -1,0 +1,140 @@
+{"frames": {
+
+"woman_legs_00000.png":
+{
+	"frame": {"x":210,"y":1786,"w":73,"h":73},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":71,"y":11,"w":73,"h":73},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00001.png":
+{
+	"frame": {"x":823,"y":895,"w":165,"h":165},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":26,"y":8,"w":165,"h":165},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00002.png":
+{
+	"frame": {"x":823,"y":657,"w":195,"h":236},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":12,"y":7,"w":195,"h":236},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00003.png":
+{
+	"frame": {"x":420,"y":1342,"w":206,"h":363},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":7,"w":206,"h":363},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00004.png":
+{
+	"frame": {"x":210,"y":1350,"w":208,"h":434},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":7,"w":208,"h":434},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00005.png":
+{
+	"frame": {"x":2,"y":1350,"w":206,"h":581},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":7,"w":206,"h":581},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00006.png":
+{
+	"frame": {"x":628,"y":1310,"w":205,"h":629},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":7,"w":205,"h":629},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00007.png":
+{
+	"frame": {"x":617,"y":668,"w":204,"h":640},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":7,"w":204,"h":640},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00008.png":
+{
+	"frame": {"x":822,"y":2,"w":203,"h":653},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":653},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00009.png":
+{
+	"frame": {"x":617,"y":2,"w":203,"h":664},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":664},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00010.png":
+{
+	"frame": {"x":412,"y":674,"w":203,"h":666},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":666},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00011.png":
+{
+	"frame": {"x":412,"y":2,"w":203,"h":670},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":670},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00012.png":
+{
+	"frame": {"x":2,"y":2,"w":203,"h":672},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":672},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00013.png":
+{
+	"frame": {"x":2,"y":676,"w":203,"h":672},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":672},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00014.png":
+{
+	"frame": {"x":207,"y":2,"w":203,"h":672},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":672},
+	"sourceSize": {"w":216,"h":683}
+},
+"woman_legs_00015.png":
+{
+	"frame": {"x":207,"y":676,"w":203,"h":672},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":203,"h":672},
+	"sourceSize": {"w":216,"h":683}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/woman_legs.png",
+	"format": "RGBA8888",
+	"size": {"w":1027,"h":1941},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:27f856457d6bb855885def4405c611b6:84958d7774b001c8d35e8f529d3cb31e:0a56bff0cde02861a4450c94cd23ba27$"
+}
+}

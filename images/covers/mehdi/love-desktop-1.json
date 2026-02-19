@@ -1,0 +1,148 @@
+{"frames": {
+
+"AnimCoeur_In_00017.png":
+{
+	"frame": {"x":231,"y":1663,"w":227,"h":333},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":88,"y":10,"w":227,"h":333},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00018.png":
+{
+	"frame": {"x":697,"y":337,"w":228,"h":336},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":88,"y":7,"w":228,"h":336},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00019.png":
+{
+	"frame": {"x":1,"y":1663,"w":228,"h":334},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":89,"y":8,"w":228,"h":334},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00020.png":
+{
+	"frame": {"x":701,"y":1,"w":277,"h":334},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":89,"y":8,"w":277,"h":334},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00021.png":
+{
+	"frame": {"x":357,"y":303,"w":338,"h":333},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":89,"y":9,"w":338,"h":333},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00022.png":
+{
+	"frame": {"x":1,"y":315,"w":336,"h":332},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":90,"y":9,"w":336,"h":332},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00023.png":
+{
+	"frame": {"x":339,"y":638,"w":336,"h":330},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":90,"y":10,"w":336,"h":330},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00024.png":
+{
+	"frame": {"x":1,"y":649,"w":335,"h":330},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":90,"y":10,"w":335,"h":330},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00025.png":
+{
+	"frame": {"x":677,"y":675,"w":334,"h":329},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":11,"w":334,"h":329},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00026.png":
+{
+	"frame": {"x":338,"y":970,"w":333,"h":327},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":12,"w":333,"h":327},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00027.png":
+{
+	"frame": {"x":1,"y":981,"w":333,"h":327},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":12,"w":333,"h":327},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00028.png":
+{
+	"frame": {"x":673,"y":1006,"w":333,"h":327},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":12,"w":333,"h":327},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00029.png":
+{
+	"frame": {"x":670,"y":1335,"w":331,"h":326},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":92,"y":13,"w":331,"h":326},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00030.png":
+{
+	"frame": {"x":336,"y":1299,"w":332,"h":327},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":12,"w":332,"h":327},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_In_00031.png":
+{
+	"frame": {"x":1,"y":1310,"w":332,"h":326},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":91,"y":13,"w":332,"h":326},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_Out_00075.png":
+{
+	"frame": {"x":1,"y":1,"w":354,"h":312},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":41,"y":43,"w":354,"h":312},
+	"sourceSize": {"w":436,"h":385}
+},
+"AnimCoeur_Out_00076.png":
+{
+	"frame": {"x":357,"y":1,"w":342,"h":300},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":50,"w":342,"h":300},
+	"sourceSize": {"w":436,"h":385}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/love-desktop-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:10607e6551b31bda6f0d50253ca1a4c2:f76661661920fc012cd193934d03a978:be0a5719cf9411edb0a4be3984879afa$"
+}
+}

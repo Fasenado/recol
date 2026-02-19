@@ -1,0 +1,316 @@
+{"frames": {
+
+"_0000_minimeca.png":
+{
+	"frame": {"x":858,"y":406,"w":26,"h":19},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":26,"h":19},
+	"sourceSize": {"w":26,"h":19}
+},
+"_0001_rouecentrale_jointjaune.png":
+{
+	"frame": {"x":1316,"y":276,"w":89,"h":94},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":89,"h":94},
+	"sourceSize": {"w":89,"h":94}
+},
+"_0002_rouecentrale_vis.png":
+{
+	"frame": {"x":1558,"y":383,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"_0003_rouecentrale_roue.png":
+{
+	"frame": {"x":1088,"y":250,"w":92,"h":95},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":95},
+	"sourceSize": {"w":92,"h":95}
+},
+"_0004_tige.png":
+{
+	"frame": {"x":1584,"y":305,"w":71,"h":63},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":71,"h":63},
+	"sourceSize": {"w":71,"h":63}
+},
+"_0005_tige2.png":
+{
+	"frame": {"x":976,"y":315,"w":93,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":93,"h":96},
+	"sourceSize": {"w":93,"h":96}
+},
+"_0006_tigedouble.png":
+{
+	"frame": {"x":858,"y":315,"w":116,"h":89},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":89},
+	"sourceSize": {"w":116,"h":89}
+},
+"_0007_grandmeca_visroue.png":
+{
+	"frame": {"x":1373,"y":402,"w":27,"h":26},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":27,"h":26},
+	"sourceSize": {"w":27,"h":26}
+},
+"_0008_grandmeca_tige.png":
+{
+	"frame": {"x":1104,"y":2,"w":143,"h":246},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":143,"h":246},
+	"sourceSize": {"w":143,"h":246}
+},
+"_0009_grandmeca_roue.png":
+{
+	"frame": {"x":1505,"y":216,"w":85,"h":87},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":85,"h":87},
+	"sourceSize": {"w":85,"h":87}
+},
+"_0010_tigecotevis.png":
+{
+	"frame": {"x":1088,"y":186,"w":14,"h":14},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":14,"h":14},
+	"sourceSize": {"w":14,"h":14}
+},
+"_0011_tigecotejoint.png":
+{
+	"frame": {"x":1501,"y":383,"w":55,"h":26},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":55,"h":26},
+	"sourceSize": {"w":55,"h":26}
+},
+"_0012_tigecote_tige.png":
+{
+	"frame": {"x":1182,"y":250,"w":41,"h":129},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":129},
+	"sourceSize": {"w":41,"h":129}
+},
+"_0013_tigecourbe.png":
+{
+	"frame": {"x":1015,"y":186,"w":71,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":71,"h":127},
+	"sourceSize": {"w":71,"h":127}
+},
+"_0014_systemegris_tige.png":
+{
+	"frame": {"x":1407,"y":133,"w":96,"h":179},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":96,"h":179},
+	"sourceSize": {"w":96,"h":179}
+},
+"_0015_systemegris_roue1.png":
+{
+	"frame": {"x":1407,"y":314,"w":92,"h":92},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":92},
+	"sourceSize": {"w":92,"h":92}
+},
+"_0016_systemegris_roue2.png":
+{
+	"frame": {"x":1506,"y":120,"w":91,"h":94},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":94},
+	"sourceSize": {"w":91,"h":94}
+},
+"_0017_rouevitesse_mask.png":
+{
+	"frame": {"x":1225,"y":385,"w":42,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":42,"h":24},
+	"sourceSize": {"w":42,"h":24}
+},
+"_0018_rouevitesse_vis.png":
+{
+	"frame": {"x":1150,"y":347,"w":27,"h":25},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":27,"h":25},
+	"sourceSize": {"w":27,"h":25}
+},
+"_0019_rouevitesse_cache.png":
+{
+	"frame": {"x":858,"y":186,"w":155,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":155,"h":127},
+	"sourceSize": {"w":155,"h":127}
+},
+"_0020_rouevitesse_roue.png":
+{
+	"frame": {"x":1373,"y":2,"w":131,"h":129},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":131,"h":129},
+	"sourceSize": {"w":132,"h":134}
+},
+"_0021_grossevis1_roue.png":
+{
+	"frame": {"x":1316,"y":372,"w":55,"h":56},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":55,"h":56},
+	"sourceSize": {"w":55,"h":56}
+},
+"_0022_grossevis1_vis.png":
+{
+	"frame": {"x":1623,"y":2,"w":32,"h":33},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":32,"h":33},
+	"sourceSize": {"w":32,"h":33}
+},
+"_0023_grossevis2_roue.png":
+{
+	"frame": {"x":1584,"y":370,"w":57,"h":58},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":57,"h":58},
+	"sourceSize": {"w":57,"h":58}
+},
+"_0024_grossevis2_vis.png":
+{
+	"frame": {"x":1373,"y":372,"w":28,"h":28},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":28,"h":28},
+	"sourceSize": {"w":28,"h":28}
+},
+"_0025_bras_vis.png":
+{
+	"frame": {"x":1225,"y":250,"w":13,"h":13},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":13,"h":13},
+	"sourceSize": {"w":13,"h":13}
+},
+"_0026_bras_joint.png":
+{
+	"frame": {"x":1150,"y":385,"w":48,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":48,"h":43},
+	"sourceSize": {"w":48,"h":43}
+},
+"_0027_bras_rebordjaune.png":
+{
+	"frame": {"x":1225,"y":276,"w":89,"h":107},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":89,"h":107},
+	"sourceSize": {"w":89,"h":107}
+},
+"_0028_rouagegris_cache.png":
+{
+	"frame": {"x":1249,"y":2,"w":122,"h":154},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":154},
+	"sourceSize": {"w":122,"h":154}
+},
+"_0029_rouagegris_roue.png":
+{
+	"frame": {"x":1071,"y":347,"w":77,"h":78},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":77,"h":78},
+	"sourceSize": {"w":77,"h":78}
+},
+"_0030_brasbas_vis.png":
+{
+	"frame": {"x":1200,"y":381,"w":23,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":23,"h":24}
+},
+"_0031_brasbas_vis2.png":
+{
+	"frame": {"x":1088,"y":202,"w":14,"h":14},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":14,"h":14},
+	"sourceSize": {"w":14,"h":14}
+},
+"_0032_brasbas_tige.png":
+{
+	"frame": {"x":1505,"y":305,"w":77,"h":76},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":77,"h":76},
+	"sourceSize": {"w":77,"h":76}
+},
+"_0033_rouagejaune_cache.png":
+{
+	"frame": {"x":2,"y":2,"w":426,"h":426},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":426,"h":426},
+	"sourceSize": {"w":426,"h":426}
+},
+"_0034_rouagejaune_rouage.png":
+{
+	"frame": {"x":1506,"y":2,"w":115,"h":116},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":115,"h":116},
+	"sourceSize": {"w":115,"h":116}
+},
+"_0035_rouagejaune2_cache.png":
+{
+	"frame": {"x":858,"y":2,"w":244,"h":182},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":182},
+	"sourceSize": {"w":244,"h":182}
+},
+"_0036_rouagejaune2_rouage.png":
+{
+	"frame": {"x":1249,"y":158,"w":115,"h":116},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":115,"h":116},
+	"sourceSize": {"w":115,"h":116}
+},
+"_0037_base.png":
+{
+	"frame": {"x":430,"y":2,"w":426,"h":426},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":426,"h":426},
+	"sourceSize": {"w":426,"h":426}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/garnier/mobile/clock.png",
+	"format": "RGBA8888",
+	"size": {"w":1657,"h":430},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:bf9b7b03888457f5e1c8937069491300:3388cb1b4daf451d9cc0a5a47ca2e741:c3aa1706bb78cea9e199026437c49a87$"
+}
+}

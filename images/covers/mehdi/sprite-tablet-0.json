@@ -1,0 +1,60 @@
+{"frames": {
+
+"1.png":
+{
+	"frame": {"x":1,"y":1,"w":2083,"h":780},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":2083,"h":780},
+	"sourceSize": {"w":2083,"h":780}
+},
+"2.png":
+{
+	"frame": {"x":2086,"y":370,"w":986,"h":365},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":986,"h":365},
+	"sourceSize": {"w":986,"h":365}
+},
+"3.png":
+{
+	"frame": {"x":2086,"y":1,"w":442,"h":367},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":442,"h":367},
+	"sourceSize": {"w":442,"h":367}
+},
+"4.png":
+{
+	"frame": {"x":2530,"y":1,"w":747,"h":318},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":747,"h":318},
+	"sourceSize": {"w":747,"h":318}
+},
+"5.png":
+{
+	"frame": {"x":1,"y":783,"w":172,"h":163},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":172,"h":163},
+	"sourceSize": {"w":172,"h":163}
+},
+"6.png":
+{
+	"frame": {"x":175,"y":783,"w":117,"h":148},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":148},
+	"sourceSize": {"w":117,"h":148}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/sprite-tablet-0.png",
+	"format": "RGBA8888",
+	"size": {"w":4096,"h":1024},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:37026f32b63e8584f036dd15ae06b2df:88890d8c3b595d575a5cd0beca67b159:d33d03376c548cc432d7beebd453eedb$"
+}
+}

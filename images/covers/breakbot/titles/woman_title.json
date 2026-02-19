@@ -1,0 +1,36 @@
+{"frames": {
+
+"woman_1.png":
+{
+	"frame": {"x":847,"y":2,"w":904,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":904,"h":215},
+	"sourceSize": {"w":904,"h":215}
+},
+"woman_2.png":
+{
+	"frame": {"x":2,"y":2,"w":478,"h":339},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":339},
+	"sourceSize": {"w":478,"h":339}
+},
+"woman_3.png":
+{
+	"frame": {"x":482,"y":2,"w":363,"h":231},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":363,"h":231},
+	"sourceSize": {"w":363,"h":231}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/titles/woman_title.png",
+	"format": "RGBA8888",
+	"size": {"w":1753,"h":343},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:7424f8ef109fc4948c0dfa50e9cc7c1d:b472e45ebd01960697a5d971da08b454:4387e517c0667e29cc16fbb30399fe63$"
+}
+}

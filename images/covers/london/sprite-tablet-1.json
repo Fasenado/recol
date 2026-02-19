@@ -1,0 +1,52 @@
+{"frames": {
+
+"Mec2.png":
+{
+	"frame": {"x":1604,"y":2,"w":344,"h":611},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":344,"h":611},
+	"sourceSize": {"w":344,"h":611}
+},
+"Meuf.png":
+{
+	"frame": {"x":2,"y":1173,"w":307,"h":564},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":564},
+	"sourceSize": {"w":312,"h":564}
+},
+"Meuf_Ombre.png":
+{
+	"frame": {"x":1604,"y":615,"w":331,"h":556},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":331,"h":556},
+	"sourceSize": {"w":331,"h":556}
+},
+"fondLondon.png":
+{
+	"frame": {"x":2,"y":2,"w":1600,"h":661},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1600,"h":661},
+	"sourceSize": {"w":1600,"h":661}
+},
+"truc-premier-plan.png":
+{
+	"frame": {"x":311,"y":665,"w":995,"h":900},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":995,"h":900},
+	"sourceSize": {"w":995,"h":900}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/london/sprite-tablet-1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:344a6bf7e97f9fe1fdf7fd5907556870:614db6ea2e9dc37a83c6d93a62256000:1521a68562e41e2de65193c7c7122c6a$"
+}
+}

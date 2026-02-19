@@ -1,0 +1,44 @@
+{"frames": {
+
+"Ombre 3.png":
+{
+	"frame": {"x":944,"y":2,"w":837,"h":837},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":837,"h":837},
+	"sourceSize": {"w":837,"h":837}
+},
+"light-1.png":
+{
+	"frame": {"x":2,"y":2,"w":940,"h":900},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":940,"h":900},
+	"sourceSize": {"w":940,"h":900}
+},
+"light-2.png":
+{
+	"frame": {"x":879,"y":904,"w":883,"h":884},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":4,"w":883,"h":884},
+	"sourceSize": {"w":940,"h":900}
+},
+"light-3.png":
+{
+	"frame": {"x":2,"y":904,"w":875,"h":886},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":5,"w":875,"h":886},
+	"sourceSize": {"w":940,"h":900}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/amadou/sprite-tablet-0.png",
+	"format": "RGBA8888",
+	"size": {"w":1783,"h":1792},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:083da83eaa784282b618d6c63d93a5c4:5f6cb5d78581c401669881e8cd8e95b2:a7307fdb2af6adb7aa305fbc29671c4d$"
+}
+}

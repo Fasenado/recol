@@ -1,0 +1,148 @@
+{"frames": {
+
+"chocolat_top_00000.png":
+{
+	"frame": {"x":183,"y":962,"w":40,"h":48},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":82,"y":82,"w":40,"h":48},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00001.png":
+{
+	"frame": {"x":183,"y":816,"w":130,"h":144},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":42,"y":30,"w":130,"h":144},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00002.png":
+{
+	"frame": {"x":2,"y":816,"w":179,"h":186},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":21,"y":6,"w":179,"h":186},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00003.png":
+{
+	"frame": {"x":315,"y":813,"w":206,"h":198},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":206,"h":198},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00004.png":
+{
+	"frame": {"x":523,"y":810,"w":219,"h":202},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":219,"h":202},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00005.png":
+{
+	"frame": {"x":975,"y":688,"w":225,"h":205},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":225,"h":205},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00006.png":
+{
+	"frame": {"x":744,"y":801,"w":229,"h":205},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":1,"w":229,"h":205},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00007.png":
+{
+	"frame": {"x":975,"y":373,"w":230,"h":313},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":230,"h":313},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00008.png":
+{
+	"frame": {"x":975,"y":2,"w":232,"h":369},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":232,"h":369},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00009.png":
+{
+	"frame": {"x":706,"y":406,"w":233,"h":393},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":233,"h":393},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00010.png":
+{
+	"frame": {"x":2,"y":410,"w":234,"h":404},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":3,"w":234,"h":404},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00011.png":
+{
+	"frame": {"x":2,"y":2,"w":233,"h":406},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":233,"h":406},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00012.png":
+{
+	"frame": {"x":237,"y":2,"w":232,"h":404},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":232,"h":404},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00013.png":
+{
+	"frame": {"x":238,"y":408,"w":232,"h":403},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":232,"h":403},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00014.png":
+{
+	"frame": {"x":471,"y":2,"w":232,"h":402},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":232,"h":402},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00015.png":
+{
+	"frame": {"x":472,"y":406,"w":232,"h":402},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":232,"h":402},
+	"sourceSize": {"w":246,"h":409}
+},
+"chocolat_top_00016.png":
+{
+	"frame": {"x":705,"y":2,"w":232,"h":402},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":232,"h":402},
+	"sourceSize": {"w":246,"h":409}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/chocolat_top.png",
+	"format": "RGBA8888",
+	"size": {"w":1222,"h":1014},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:00603c10bfc57a2644cdc13b0c561223:cdb5eec43052abb053a54b81773bf3f9:545ab71950bac4658a9a797195aef744$"
+}
+}

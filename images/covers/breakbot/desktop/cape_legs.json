@@ -1,0 +1,180 @@
+{"frames": {
+
+"cape_legs_00000.png":
+{
+	"frame": {"x":608,"y":526,"w":63,"h":63},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":174,"y":5,"w":63,"h":63},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00001.png":
+{
+	"frame": {"x":197,"y":1791,"w":143,"h":158},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":131,"y":3,"w":143,"h":158},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00002.png":
+{
+	"frame": {"x":2,"y":1745,"w":193,"h":187},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":93,"y":2,"w":193,"h":187},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00003.png":
+{
+	"frame": {"x":1140,"y":1632,"w":244,"h":320},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":49,"y":2,"w":244,"h":320},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00004.png":
+{
+	"frame": {"x":1140,"y":1234,"w":277,"h":396},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":23,"y":2,"w":277,"h":396},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00005.png":
+{
+	"frame": {"x":608,"y":2,"w":301,"h":522},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":301,"h":522},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00006.png":
+{
+	"frame": {"x":2,"y":586,"w":344,"h":564},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":344,"h":564},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00007.png":
+{
+	"frame": {"x":2,"y":2,"w":348,"h":582},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":2,"w":348,"h":582},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00008.png":
+{
+	"frame": {"x":2,"y":1152,"w":304,"h":591},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":60,"y":2,"w":304,"h":591},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00009.png":
+{
+	"frame": {"x":352,"y":2,"w":254,"h":594},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":254,"h":594},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00010.png":
+{
+	"frame": {"x":348,"y":598,"w":220,"h":592},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":88,"y":2,"w":220,"h":592},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00011.png":
+{
+	"frame": {"x":570,"y":598,"w":201,"h":592},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":90,"y":2,"w":201,"h":592},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00012.png":
+{
+	"frame": {"x":1188,"y":618,"w":202,"h":593},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":89,"y":2,"w":202,"h":593},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00013.png":
+{
+	"frame": {"x":308,"y":1192,"w":207,"h":597},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":207,"h":597},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00014.png":
+{
+	"frame": {"x":517,"y":1192,"w":207,"h":598},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":83,"y":2,"w":207,"h":598},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00015.png":
+{
+	"frame": {"x":911,"y":2,"w":208,"h":610},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":82,"y":2,"w":208,"h":610},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00016.png":
+{
+	"frame": {"x":1121,"y":2,"w":206,"h":614},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":206,"h":614},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00017.png":
+{
+	"frame": {"x":773,"y":614,"w":206,"h":615},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":206,"h":615},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00018.png":
+{
+	"frame": {"x":726,"y":1231,"w":205,"h":615},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":205,"h":615},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00019.png":
+{
+	"frame": {"x":981,"y":618,"w":205,"h":614},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":205,"h":614},
+	"sourceSize": {"w":371,"h":617}
+},
+"cape_legs_00020.png":
+{
+	"frame": {"x":933,"y":1234,"w":205,"h":613},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":84,"y":2,"w":205,"h":613},
+	"sourceSize": {"w":371,"h":617}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/cape_legs.png",
+	"format": "RGBA8888",
+	"size": {"w":1419,"h":1954},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:6760cc0dd342fa87dfdc847df48f46aa:f6825465f6e88944e1bcdf69a14e2d91:9e9664f71d870f9c3acd138fe4fe508d$"
+}
+}

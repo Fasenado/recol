@@ -1,0 +1,92 @@
+{"frames": {
+
+"chocolat_head_00000.png":
+{
+	"frame": {"x":72,"y":1165,"w":21,"h":34},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":47,"y":130,"w":21,"h":34},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00001.png":
+{
+	"frame": {"x":2,"y":1165,"w":68,"h":109},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":54,"w":68,"h":109},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00002.png":
+{
+	"frame": {"x":2,"y":1016,"w":87,"h":147},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":18,"w":87,"h":147},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00003.png":
+{
+	"frame": {"x":2,"y":851,"w":94,"h":163},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":5,"w":94,"h":163},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00004.png":
+{
+	"frame": {"x":2,"y":681,"w":100,"h":168},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":1,"w":100,"h":168},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00005.png":
+{
+	"frame": {"x":2,"y":509,"w":103,"h":170},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":103,"h":170},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00006.png":
+{
+	"frame": {"x":2,"y":2,"w":104,"h":168},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":104,"h":168},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00007.png":
+{
+	"frame": {"x":2,"y":172,"w":104,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":104,"h":167},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00008.png":
+{
+	"frame": {"x":2,"y":341,"w":104,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":104,"h":166},
+	"sourceSize": {"w":105,"h":172}
+},
+"chocolat_head_00009.png":
+{
+	"frame": {"x":2,"y":341,"w":104,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":104,"h":166},
+	"sourceSize": {"w":105,"h":172}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/chocolat_head.png",
+	"format": "RGBA8888",
+	"size": {"w":108,"h":1276},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:abb5940bde9c900e3802451bcc63b624:73eb67dd690f915e0420991aaa3fa1bc:0c82830a348cb638560e94128141fef3$"
+}
+}

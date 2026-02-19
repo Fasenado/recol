@@ -1,0 +1,237 @@
+{"frames": {
+
+"logoblanc-boucle_00000.png":
+{
+	"frame": {"x":1,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00001.png":
+{
+	"frame": {"x":1,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00002.png":
+{
+	"frame": {"x":1003,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00003.png":
+{
+	"frame": {"x":2005,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00004.png":
+{
+	"frame": {"x":3007,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00005.png":
+{
+	"frame": {"x":1,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00006.png":
+{
+	"frame": {"x":1003,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00007.png":
+{
+	"frame": {"x":1003,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00008.png":
+{
+	"frame": {"x":2005,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00009.png":
+{
+	"frame": {"x":3007,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00010.png":
+{
+	"frame": {"x":1,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00011.png":
+{
+	"frame": {"x":1003,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00012.png":
+{
+	"frame": {"x":2005,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00013.png":
+{
+	"frame": {"x":2005,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00014.png":
+{
+	"frame": {"x":1,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00015.png":
+{
+	"frame": {"x":1003,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00016.png":
+{
+	"frame": {"x":2005,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00017.png":
+{
+	"frame": {"x":3007,"y":1,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00018.png":
+{
+	"frame": {"x":1,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00019.png":
+{
+	"frame": {"x":1,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00020.png":
+{
+	"frame": {"x":1003,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00021.png":
+{
+	"frame": {"x":2005,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00022.png":
+{
+	"frame": {"x":3007,"y":253,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00023.png":
+{
+	"frame": {"x":1,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+},
+"logoblanc-boucle_00024.png":
+{
+	"frame": {"x":1003,"y":505,"w":1000,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1000,"h":250},
+	"sourceSize": {"w":1000,"h":250},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/views/xp/tablet/title-white.png",
+	"format": "RGBA8888",
+	"size": {"w":4008,"h":756},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:3f7fd23665c638b1ac27ff2831fdbcd8:543312c659acf238e01dde3deae8da94:a68e2baa902475f1f02261e4e1633669$"
+}
+}

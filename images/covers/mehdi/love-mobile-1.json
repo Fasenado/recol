@@ -1,0 +1,140 @@
+{"frames": {
+
+"AnimCoeur_In_00016.png":
+{
+	"frame": {"x":951,"y":325,"w":43,"h":168},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":43,"y":5,"w":43,"h":168},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00021.png":
+{
+	"frame": {"x":809,"y":155,"w":170,"h":168},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":44,"y":4,"w":170,"h":168},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00022.png":
+{
+	"frame": {"x":609,"y":168,"w":170,"h":168},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":44,"y":4,"w":170,"h":168},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00023.png":
+{
+	"frame": {"x":408,"y":180,"w":170,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":44,"y":4,"w":170,"h":167},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00024.png":
+{
+	"frame": {"x":205,"y":183,"w":169,"h":167},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":44,"y":4,"w":169,"h":167},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00026.png":
+{
+	"frame": {"x":1,"y":184,"w":168,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":5,"w":168,"h":166},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00027.png":
+{
+	"frame": {"x":781,"y":325,"w":168,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":5,"w":168,"h":166},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00028.png":
+{
+	"frame": {"x":580,"y":338,"w":168,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":5,"w":168,"h":166},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00029.png":
+{
+	"frame": {"x":376,"y":349,"w":167,"h":165},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":6,"w":167,"h":165},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00030.png":
+{
+	"frame": {"x":750,"y":493,"w":167,"h":166},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":5,"w":167,"h":166},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00031.png":
+{
+	"frame": {"x":545,"y":506,"w":167,"h":165},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":45,"y":6,"w":167,"h":165},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_In_00033.png":
+{
+	"frame": {"x":609,"y":1,"w":198,"h":165},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":6,"w":198,"h":165},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_Out_00068.png":
+{
+	"frame": {"x":1,"y":1,"w":202,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":7,"w":202,"h":181},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_Out_00069.png":
+{
+	"frame": {"x":205,"y":1,"w":201,"h":180},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":7,"w":201,"h":180},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_Out_00070.png":
+{
+	"frame": {"x":408,"y":1,"w":199,"h":177},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":9,"w":199,"h":177},
+	"sourceSize": {"w":218,"h":193}
+},
+"AnimCoeur_Out_00076.png":
+{
+	"frame": {"x":809,"y":1,"w":172,"h":152},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":23,"y":24,"w":172,"h":152},
+	"sourceSize": {"w":218,"h":193}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/love-mobile-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:10607e6551b31bda6f0d50253ca1a4c2:f76661661920fc012cd193934d03a978:be0a5719cf9411edb0a4be3984879afa$"
+}
+}

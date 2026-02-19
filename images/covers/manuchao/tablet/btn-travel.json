@@ -1,0 +1,212 @@
+{"frames": {
+
+"travel_BTN 2_00001.jpg":
+{
+	"frame": {"x":2,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00002.jpg":
+{
+	"frame": {"x":74,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00003.jpg":
+{
+	"frame": {"x":146,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00004.jpg":
+{
+	"frame": {"x":218,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00005.jpg":
+{
+	"frame": {"x":290,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00006.jpg":
+{
+	"frame": {"x":362,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00007.jpg":
+{
+	"frame": {"x":434,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00008.jpg":
+{
+	"frame": {"x":506,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00009.jpg":
+{
+	"frame": {"x":578,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00010.jpg":
+{
+	"frame": {"x":650,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00011.jpg":
+{
+	"frame": {"x":722,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00012.jpg":
+{
+	"frame": {"x":794,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00013.jpg":
+{
+	"frame": {"x":866,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00014.jpg":
+{
+	"frame": {"x":938,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00015.jpg":
+{
+	"frame": {"x":1010,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00016.jpg":
+{
+	"frame": {"x":1082,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00017.jpg":
+{
+	"frame": {"x":1154,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00018.jpg":
+{
+	"frame": {"x":1226,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00019.jpg":
+{
+	"frame": {"x":1298,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00020.jpg":
+{
+	"frame": {"x":1370,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00021.jpg":
+{
+	"frame": {"x":1442,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00022.jpg":
+{
+	"frame": {"x":1514,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00023.jpg":
+{
+	"frame": {"x":1586,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00024.jpg":
+{
+	"frame": {"x":1658,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+},
+"travel_BTN 2_00025.jpg":
+{
+	"frame": {"x":1730,"y":2,"w":70,"h":75},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":75},
+	"sourceSize": {"w":70,"h":75}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/manuchao/tablet/btn-travel.png",
+	"format": "RGBA8888",
+	"size": {"w":1802,"h":79},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:76c373cc3e8a8a53c843cfba0f04b171:5a00808dc51e12e1e5fff5066c3f8a7b:cf070e8b4462607a200a826ec18517c8$"
+}
+}

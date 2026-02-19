@@ -1,0 +1,36 @@
+{"frames": {
+
+"cape_1.png":
+{
+	"frame": {"x":566,"y":2,"w":1047,"h":190},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1047,"h":190},
+	"sourceSize": {"w":1047,"h":190}
+},
+"cape_2.png":
+{
+	"frame": {"x":2,"y":2,"w":562,"h":317},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":562,"h":317},
+	"sourceSize": {"w":562,"h":317}
+},
+"cape_3.png":
+{
+	"frame": {"x":566,"y":194,"w":399,"h":164},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":399,"h":164},
+	"sourceSize": {"w":399,"h":164}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/titles/cape_title.png",
+	"format": "RGBA8888",
+	"size": {"w":1615,"h":360},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:41c739770e988485cd45dbf59cf28039:1960689d431e097528a9dac9e3101187:82c09a5c50fc3cc8c10b4f0d9286b7f9$"
+}
+}

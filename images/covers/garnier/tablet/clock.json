@@ -1,0 +1,316 @@
+{"frames": {
+
+"_0000_minimeca.png":
+{
+	"frame": {"x":1174,"y":875,"w":42,"h":31},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":42,"h":31},
+	"sourceSize": {"w":42,"h":31}
+},
+"_0001_rouecentrale_jointjaune.png":
+{
+	"frame": {"x":1645,"y":759,"w":147,"h":156},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":156},
+	"sourceSize": {"w":147,"h":156}
+},
+"_0002_rouecentrale_vis.png":
+{
+	"frame": {"x":1093,"y":875,"w":39,"h":39},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":39,"h":39},
+	"sourceSize": {"w":39,"h":39}
+},
+"_0003_rouecentrale_roue.png":
+{
+	"frame": {"x":1219,"y":713,"w":152,"h":157},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":157},
+	"sourceSize": {"w":152,"h":157}
+},
+"_0004_tige.png":
+{
+	"frame": {"x":1924,"y":779,"w":118,"h":105},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":118,"h":105},
+	"sourceSize": {"w":118,"h":105}
+},
+"_0005_tige2.png":
+{
+	"frame": {"x":1063,"y":713,"w":154,"h":160},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":154,"h":160},
+	"sourceSize": {"w":154,"h":160}
+},
+"_0006_tigedouble.png":
+{
+	"frame": {"x":868,"y":713,"w":193,"h":148},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":193,"h":148},
+	"sourceSize": {"w":193,"h":148}
+},
+"_0007_grandmeca_visroue.png":
+{
+	"frame": {"x":1832,"y":261,"w":45,"h":42},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":45,"h":42},
+	"sourceSize": {"w":45,"h":42}
+},
+"_0008_grandmeca_tige.png":
+{
+	"frame": {"x":1424,"y":306,"w":237,"h":410},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":237,"h":410},
+	"sourceSize": {"w":237,"h":410}
+},
+"_0009_grandmeca_roue.png":
+{
+	"frame": {"x":1894,"y":440,"w":141,"h":145},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":141,"h":145},
+	"sourceSize": {"w":141,"h":145}
+},
+"_0010_tigecotevis.png":
+{
+	"frame": {"x":1824,"y":578,"w":22,"h":22},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":22,"h":22},
+	"sourceSize": {"w":22,"h":22}
+},
+"_0011_tigecotejoint.png":
+{
+	"frame": {"x":950,"y":863,"w":92,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":43},
+	"sourceSize": {"w":92,"h":43}
+},
+"_0012_tigecote_tige.png":
+{
+	"frame": {"x":1824,"y":306,"w":68,"h":214},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":214},
+	"sourceSize": {"w":68,"h":214}
+},
+"_0013_tigecourbe.png":
+{
+	"frame": {"x":1526,"y":718,"w":117,"h":212},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":212},
+	"sourceSize": {"w":117,"h":212}
+},
+"_0014_systemegris_tige.png":
+{
+	"frame": {"x":1663,"y":306,"w":159,"h":297},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":159,"h":297},
+	"sourceSize": {"w":159,"h":297}
+},
+"_0015_systemegris_roue1.png":
+{
+	"frame": {"x":1663,"y":605,"w":152,"h":152},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":152},
+	"sourceSize": {"w":152,"h":152}
+},
+"_0016_systemegris_roue2.png":
+{
+	"frame": {"x":1373,"y":718,"w":151,"h":156},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":151,"h":156},
+	"sourceSize": {"w":151,"h":156}
+},
+"_0017_rouevitesse_mask.png":
+{
+	"frame": {"x":1794,"y":891,"w":69,"h":39},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":69,"h":39},
+	"sourceSize": {"w":69,"h":39}
+},
+"_0018_rouevitesse_vis.png":
+{
+	"frame": {"x":1865,"y":891,"w":45,"h":42},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":45,"h":42},
+	"sourceSize": {"w":45,"h":42}
+},
+"_0019_rouevitesse_cache.png":
+{
+	"frame": {"x":2,"y":713,"w":258,"h":212},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":258,"h":212},
+	"sourceSize": {"w":258,"h":212}
+},
+"_0020_rouevitesse_roue.png":
+{
+	"frame": {"x":262,"y":713,"w":218,"h":214},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":218,"h":214},
+	"sourceSize": {"w":220,"h":223}
+},
+"_0021_grossevis1_roue.png":
+{
+	"frame": {"x":1946,"y":685,"w":92,"h":92},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":92},
+	"sourceSize": {"w":92,"h":92}
+},
+"_0022_grossevis1_vis.png":
+{
+	"frame": {"x":1824,"y":522,"w":52,"h":54},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":54},
+	"sourceSize": {"w":52,"h":54}
+},
+"_0023_grossevis2_roue.png":
+{
+	"frame": {"x":1946,"y":587,"w":95,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":95,"h":96},
+	"sourceSize": {"w":95,"h":96}
+},
+"_0024_grossevis2_vis.png":
+{
+	"frame": {"x":1044,"y":875,"w":47,"h":46},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":47,"h":46},
+	"sourceSize": {"w":47,"h":46}
+},
+"_0025_bras_vis.png":
+{
+	"frame": {"x":1842,"y":734,"w":21,"h":21},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":21,"h":21},
+	"sourceSize": {"w":21,"h":21}
+},
+"_0026_bras_joint.png":
+{
+	"frame": {"x":868,"y":863,"w":80,"h":72},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":80,"h":72},
+	"sourceSize": {"w":80,"h":72}
+},
+"_0027_bras_rebordjaune.png":
+{
+	"frame": {"x":1894,"y":261,"w":147,"h":177},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":177},
+	"sourceSize": {"w":147,"h":177}
+},
+"_0028_rouagegris_cache.png":
+{
+	"frame": {"x":1832,"y":2,"w":202,"h":257},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":202,"h":257},
+	"sourceSize": {"w":202,"h":257}
+},
+"_0029_rouagegris_roue.png":
+{
+	"frame": {"x":1794,"y":759,"w":128,"h":130},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":130},
+	"sourceSize": {"w":128,"h":130}
+},
+"_0030_brasbas_vis.png":
+{
+	"frame": {"x":1134,"y":875,"w":38,"h":40},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":38,"h":40},
+	"sourceSize": {"w":38,"h":40}
+},
+"_0031_brasbas_vis2.png":
+{
+	"frame": {"x":1817,"y":734,"w":23,"h":23},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":23},
+	"sourceSize": {"w":23,"h":23}
+},
+"_0032_brasbas_tige.png":
+{
+	"frame": {"x":1817,"y":605,"w":127,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":127,"h":127},
+	"sourceSize": {"w":127,"h":127}
+},
+"_0033_rouagejaune_cache.png":
+{
+	"frame": {"x":2,"y":2,"w":709,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":709,"h":709},
+	"sourceSize": {"w":709,"h":709}
+},
+"_0034_rouagejaune_rouage.png":
+{
+	"frame": {"x":482,"y":713,"w":191,"h":193},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":191,"h":193},
+	"sourceSize": {"w":191,"h":193}
+},
+"_0035_rouagejaune2_cache.png":
+{
+	"frame": {"x":1424,"y":2,"w":406,"h":302},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":406,"h":302},
+	"sourceSize": {"w":406,"h":302}
+},
+"_0036_rouagejaune2_rouage.png":
+{
+	"frame": {"x":675,"y":713,"w":191,"h":193},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":191,"h":193},
+	"sourceSize": {"w":191,"h":193}
+},
+"_0037_base.png":
+{
+	"frame": {"x":713,"y":2,"w":709,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":709,"h":709},
+	"sourceSize": {"w":709,"h":709}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/garnier/tablet/clock.png",
+	"format": "RGBA8888",
+	"size": {"w":2045,"h":937},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:bf9b7b03888457f5e1c8937069491300:3388cb1b4daf451d9cc0a5a47ca2e741:c3aa1706bb78cea9e199026437c49a87$"
+}
+}

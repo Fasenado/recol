@@ -1,0 +1,156 @@
+{"frames": {
+
+"LumièreJPG2_00132.jpg":
+{
+	"frame": {"x":2,"y":2,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00133.jpg":
+{
+	"frame": {"x":482,"y":2,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00134.jpg":
+{
+	"frame": {"x":962,"y":2,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00135.jpg":
+{
+	"frame": {"x":1442,"y":2,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00136.jpg":
+{
+	"frame": {"x":2,"y":188,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00137.jpg":
+{
+	"frame": {"x":482,"y":188,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00138.jpg":
+{
+	"frame": {"x":962,"y":188,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00139.jpg":
+{
+	"frame": {"x":1442,"y":188,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00140.jpg":
+{
+	"frame": {"x":2,"y":374,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00141.jpg":
+{
+	"frame": {"x":482,"y":374,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00142.jpg":
+{
+	"frame": {"x":962,"y":374,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00143.jpg":
+{
+	"frame": {"x":1442,"y":374,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00144.jpg":
+{
+	"frame": {"x":2,"y":560,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00145.jpg":
+{
+	"frame": {"x":482,"y":560,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00146.jpg":
+{
+	"frame": {"x":962,"y":560,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00147.jpg":
+{
+	"frame": {"x":1442,"y":560,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00148.jpg":
+{
+	"frame": {"x":2,"y":746,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+},
+"LumièreJPG2_00149.jpg":
+{
+	"frame": {"x":482,"y":746,"w":478,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":478,"h":184},
+	"sourceSize": {"w":478,"h":184}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/london/spritejpg-desktop-3.jpg",
+	"format": "RGB888",
+	"size": {"w":1922,"h":932},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:473f83730394d0f169ee9169e8b20212:d281248d726cba3791f618563fbb4b8c:731a0ac768e1eff16940904e414daf04$"
+}
+}

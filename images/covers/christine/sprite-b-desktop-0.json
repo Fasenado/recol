@@ -1,0 +1,28 @@
+{"frames": {
+
+"christine.png":
+{
+	"frame": {"x":2,"y":500,"w":1409,"h":971},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":1409,"h":971},
+	"sourceSize": {"w":1409,"h":973}
+},
+"parquet.png":
+{
+	"frame": {"x":2,"y":2,"w":1920,"h":496},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1920,"h":496},
+	"sourceSize": {"w":1920,"h":496}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/sprite-b-desktop-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:bbc45dc36952f9331bbece9487005117:32a5f6193e03bd45773430de6b894d34:014ac66c11005c05aa0487fcf71d350e$"
+}
+}

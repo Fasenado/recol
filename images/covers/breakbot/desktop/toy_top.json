@@ -1,0 +1,196 @@
+{"frames": {
+
+"toy_top_00000.png":
+{
+	"frame": {"x":468,"y":904,"w":71,"h":77},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":63,"y":61,"w":71,"h":77},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00001.png":
+{
+	"frame": {"x":1549,"y":793,"w":132,"h":143},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":32,"y":28,"w":132,"h":143},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00002.png":
+{
+	"frame": {"x":1380,"y":795,"w":167,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":9,"w":167,"h":181},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00003.png":
+{
+	"frame": {"x":1195,"y":800,"w":183,"h":198},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":1,"w":183,"h":198},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00004.png":
+{
+	"frame": {"x":940,"y":804,"w":253,"h":201},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":253,"h":201},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00005.png":
+{
+	"frame": {"x":678,"y":808,"w":260,"h":200},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":0,"w":260,"h":200},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00006.png":
+{
+	"frame": {"x":1482,"y":200,"w":280,"h":196},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":280,"h":196},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00007.png":
+{
+	"frame": {"x":1525,"y":2,"w":291,"h":196},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":291,"h":196},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00008.png":
+{
+	"frame": {"x":215,"y":530,"w":251,"h":416},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":251,"h":416},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00009.png":
+{
+	"frame": {"x":213,"y":2,"w":209,"h":526},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":209,"h":526},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00010.png":
+{
+	"frame": {"x":2,"y":2,"w":209,"h":592},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":209,"h":592},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00011.png":
+{
+	"frame": {"x":424,"y":2,"w":209,"h":496},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":2,"w":209,"h":496},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00012.png":
+{
+	"frame": {"x":1058,"y":2,"w":209,"h":398},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":1,"w":209,"h":398},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00013.png":
+{
+	"frame": {"x":2,"y":596,"w":211,"h":403},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":1,"w":211,"h":403},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00014.png":
+{
+	"frame": {"x":1525,"y":398,"w":212,"h":393},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":1,"w":212,"h":393},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00015.png":
+{
+	"frame": {"x":1312,"y":399,"w":211,"h":394},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":1,"w":211,"h":394},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00016.png":
+{
+	"frame": {"x":1269,"y":2,"w":211,"h":395},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":1,"w":211,"h":395},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00017.png":
+{
+	"frame": {"x":1100,"y":402,"w":210,"h":396},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":1,"w":210,"h":396},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00018.png":
+{
+	"frame": {"x":888,"y":404,"w":210,"h":398},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":1,"w":210,"h":398},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00019.png":
+{
+	"frame": {"x":846,"y":2,"w":210,"h":400},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":1,"w":210,"h":400},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00020.png":
+{
+	"frame": {"x":635,"y":2,"w":209,"h":401},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":1,"w":209,"h":401},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00021.png":
+{
+	"frame": {"x":468,"y":500,"w":208,"h":402},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":1,"w":208,"h":402},
+	"sourceSize": {"w":300,"h":596}
+},
+"toy_top_00022.png":
+{
+	"frame": {"x":678,"y":405,"w":208,"h":401},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":208,"h":401},
+	"sourceSize": {"w":300,"h":596}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/toy_top.png",
+	"format": "RGBA8888",
+	"size": {"w":1818,"h":1010},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:95affc2a383753fab8e4b4511e17e2dd:4b63404c9ba33ec8dd819a7a5ecb93a2:03fe5afdbb642853888fb9e03d637696$"
+}
+}

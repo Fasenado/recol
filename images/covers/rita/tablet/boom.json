@@ -1,0 +1,116 @@
+{"frames": {
+
+"boum_00000.png":
+{
+	"frame": {"x":112,"y":2,"w":3,"h":13},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":33,"y":22,"w":3,"h":13},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00001.png":
+{
+	"frame": {"x":2,"y":151,"w":17,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":20,"y":21,"w":17,"h":15},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00002.png":
+{
+	"frame": {"x":98,"y":150,"w":20,"h":19},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":19,"w":20,"h":19},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00003.png":
+{
+	"frame": {"x":50,"y":198,"w":32,"h":39},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":9,"w":32,"h":39},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00004.png":
+{
+	"frame": {"x":2,"y":171,"w":46,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":46,"h":45},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00005.png":
+{
+	"frame": {"x":50,"y":151,"w":46,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":46,"h":45},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00006.png":
+{
+	"frame": {"x":2,"y":56,"w":53,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":53,"h":45},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00007.png":
+{
+	"frame": {"x":57,"y":56,"w":53,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":53,"h":45},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00008.png":
+{
+	"frame": {"x":2,"y":2,"w":53,"h":52},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":53,"h":52},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00009.png":
+{
+	"frame": {"x":57,"y":2,"w":53,"h":52},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":53,"h":52},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00010.png":
+{
+	"frame": {"x":2,"y":103,"w":46,"h":46},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":9,"w":46,"h":46},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00011.png":
+{
+	"frame": {"x":50,"y":103,"w":46,"h":46},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":9,"w":46,"h":46},
+	"sourceSize": {"w":58,"h":58}
+},
+"boum_00012.png":
+{
+	"frame": {"x":98,"y":103,"w":21,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":10,"w":21,"h":45},
+	"sourceSize": {"w":58,"h":58}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/rita/tablet/boom.png",
+	"format": "RGBA8888",
+	"size": {"w":128,"h":256},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:7af5220cbb96f3baf832888db512271e:698d532f8a3726670c0e368dfb80b374:d1fc1e92ec4e9309d4108f1ba0321f87$"
+}
+}

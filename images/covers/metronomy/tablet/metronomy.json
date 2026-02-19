@@ -1,0 +1,452 @@
+{"frames": {
+
+"ciel.jpg":
+{
+	"frame": {"x":2,"y":2,"w":1600,"h":613},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1600,"h":613},
+	"sourceSize": {"w":1600,"h":613}
+},
+"ecume.jpg":
+{
+	"frame": {"x":2,"y":1110,"w":1600,"h":9},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1600,"h":9},
+	"sourceSize": {"w":1600,"h":9}
+},
+"feuille1.png":
+{
+	"frame": {"x":1738,"y":279,"w":84,"h":130},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":84,"h":130},
+	"sourceSize": {"w":84,"h":130}
+},
+"feuille2.png":
+{
+	"frame": {"x":1738,"y":145,"w":128,"h":132},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":132},
+	"sourceSize": {"w":128,"h":132}
+},
+"feuille3.png":
+{
+	"frame": {"x":1902,"y":2,"w":132,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":169},
+	"sourceSize": {"w":132,"h":169}
+},
+"feuille4.png":
+{
+	"frame": {"x":1604,"y":2,"w":147,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":141},
+	"sourceSize": {"w":147,"h":141}
+},
+"feuille5.png":
+{
+	"frame": {"x":1860,"y":307,"w":68,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":149},
+	"sourceSize": {"w":68,"h":149}
+},
+"lfeuille1.png":
+{
+	"frame": {"x":1604,"y":316,"w":84,"h":130},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":84,"h":130},
+	"sourceSize": {"w":84,"h":130}
+},
+"lfeuille2.png":
+{
+	"frame": {"x":1868,"y":173,"w":128,"h":132},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":128,"h":132},
+	"sourceSize": {"w":128,"h":132}
+},
+"lfeuille3.png":
+{
+	"frame": {"x":1604,"y":145,"w":132,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":169},
+	"sourceSize": {"w":132,"h":169}
+},
+"lfeuille4.png":
+{
+	"frame": {"x":1753,"y":2,"w":147,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":147,"h":141},
+	"sourceSize": {"w":147,"h":141}
+},
+"lfeuille5.png":
+{
+	"frame": {"x":1726,"y":411,"w":68,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":68,"h":149},
+	"sourceSize": {"w":68,"h":149}
+},
+"lueur.png":
+{
+	"frame": {"x":2,"y":617,"w":1600,"h":229},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":130,"w":1600,"h":229},
+	"sourceSize": {"w":1600,"h":359}
+},
+"mer.jpg":
+{
+	"frame": {"x":2,"y":848,"w":1600,"h":129},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1600,"h":129},
+	"sourceSize": {"w":1600,"h":129}
+},
+"oiseau_00000.png":
+{
+	"frame": {"x":1690,"y":316,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00001.png":
+{
+	"frame": {"x":1690,"y":333,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00002.png":
+{
+	"frame": {"x":1690,"y":350,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00003.png":
+{
+	"frame": {"x":1690,"y":367,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00004.png":
+{
+	"frame": {"x":1690,"y":384,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00005.png":
+{
+	"frame": {"x":1690,"y":401,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00006.png":
+{
+	"frame": {"x":1796,"y":417,"w":34,"h":14},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":14},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00007.png":
+{
+	"frame": {"x":1796,"y":433,"w":34,"h":14},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":14},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00008.png":
+{
+	"frame": {"x":1604,"y":448,"w":34,"h":13},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":13},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00009.png":
+{
+	"frame": {"x":1604,"y":463,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00010.png":
+{
+	"frame": {"x":1676,"y":481,"w":34,"h":11},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":11},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00011.png":
+{
+	"frame": {"x":1604,"y":491,"w":34,"h":11},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":14,"w":34,"h":11},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00012.png":
+{
+	"frame": {"x":1640,"y":463,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":12,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00013.png":
+{
+	"frame": {"x":1676,"y":467,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":10,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00014.png":
+{
+	"frame": {"x":1640,"y":448,"w":34,"h":13},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":9,"w":34,"h":13},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00015.png":
+{
+	"frame": {"x":1824,"y":315,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":7,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00016.png":
+{
+	"frame": {"x":1824,"y":279,"w":34,"h":16},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":6,"w":34,"h":16},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00017.png":
+{
+	"frame": {"x":1998,"y":304,"w":34,"h":17},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":5,"w":34,"h":17},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00018.png":
+{
+	"frame": {"x":1998,"y":263,"w":34,"h":19},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":34,"h":19},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00019.png":
+{
+	"frame": {"x":1998,"y":219,"w":34,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":34,"h":20},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00020.png":
+{
+	"frame": {"x":1998,"y":173,"w":34,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":34,"h":21},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00021.png":
+{
+	"frame": {"x":1998,"y":196,"w":34,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":34,"h":21},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00022.png":
+{
+	"frame": {"x":1998,"y":241,"w":34,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":34,"h":20},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00023.png":
+{
+	"frame": {"x":1998,"y":284,"w":34,"h":18},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":4,"w":34,"h":18},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00024.png":
+{
+	"frame": {"x":1824,"y":297,"w":34,"h":16},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":7,"w":34,"h":16},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00025.png":
+{
+	"frame": {"x":1824,"y":332,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":10,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00026.png":
+{
+	"frame": {"x":1604,"y":477,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":13,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00027.png":
+{
+	"frame": {"x":1640,"y":477,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00028.png":
+{
+	"frame": {"x":1604,"y":463,"w":34,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":12},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00029.png":
+{
+	"frame": {"x":1676,"y":452,"w":34,"h":13},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":13},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00030.png":
+{
+	"frame": {"x":1796,"y":449,"w":34,"h":14},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":14},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00031.png":
+{
+	"frame": {"x":1930,"y":307,"w":34,"h":14},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":14},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00032.png":
+{
+	"frame": {"x":1824,"y":349,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00033.png":
+{
+	"frame": {"x":1824,"y":366,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00034.png":
+{
+	"frame": {"x":1824,"y":383,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00035.png":
+{
+	"frame": {"x":1824,"y":400,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00036.png":
+{
+	"frame": {"x":1690,"y":418,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00037.png":
+{
+	"frame": {"x":1690,"y":435,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"oiseau_00038.png":
+{
+	"frame": {"x":1690,"y":316,"w":34,"h":15},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":15,"w":34,"h":15},
+	"sourceSize": {"w":35,"h":30}
+},
+"plage.jpg":
+{
+	"frame": {"x":2,"y":979,"w":1600,"h":129},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1600,"h":129},
+	"sourceSize": {"w":1600,"h":129}
+},
+"tronc.png":
+{
+	"frame": {"x":2,"y":1121,"w":592,"h":42},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":592,"h":42},
+	"sourceSize": {"w":592,"h":42}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "/images/covers/metronomy/tablet/metronomy.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:bb67356adfb85e69381a3e590f7e86aa:785946d64ec26b44614e9bd47b95966c:b33e93161769763ab47982206cd97513$"
+}
+}

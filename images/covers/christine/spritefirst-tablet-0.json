@@ -1,0 +1,52 @@
+{"frames": {
+
+"Bouquet Anim_00000.png":
+{
+	"frame": {"x":2,"y":2,"w":248,"h":221},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":51,"w":248,"h":221},
+	"sourceSize": {"w":258,"h":272}
+},
+"CheveuxBack_00000.png":
+{
+	"frame": {"x":420,"y":2,"w":133,"h":153},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":4,"w":133,"h":153},
+	"sourceSize": {"w":196,"h":226}
+},
+"CheveuxFront_00000.png":
+{
+	"frame": {"x":252,"y":2,"w":166,"h":163},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":54,"w":166,"h":163},
+	"sourceSize": {"w":196,"h":226}
+},
+"Fils1_00000.png":
+{
+	"frame": {"x":420,"y":157,"w":60,"h":68},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":68},
+	"sourceSize": {"w":60,"h":68}
+},
+"Fils2_00000.png":
+{
+	"frame": {"x":252,"y":167,"w":85,"h":62},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":85,"h":62},
+	"sourceSize": {"w":101,"h":62}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/spritefirst-tablet-0.png",
+	"format": "RGBA8888",
+	"size": {"w":555,"h":231},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:34e0373befa05e841b381b68a5b9eca3:4ea3f4178760a54ef7f8a54860439423:91431909132b29e1c60b29cd9e55100b$"
+}
+}

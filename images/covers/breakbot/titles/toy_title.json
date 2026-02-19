@@ -1,0 +1,36 @@
+{"frames": {
+
+"toy_1.png":
+{
+	"frame": {"x":578,"y":2,"w":1047,"h":190},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1047,"h":190},
+	"sourceSize": {"w":1047,"h":190}
+},
+"toy_2.png":
+{
+	"frame": {"x":2,"y":2,"w":574,"h":276},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":574,"h":276},
+	"sourceSize": {"w":574,"h":276}
+},
+"toy_3.png":
+{
+	"frame": {"x":578,"y":194,"w":575,"h":103},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":575,"h":103},
+	"sourceSize": {"w":575,"h":103}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/titles/toy_title.png",
+	"format": "RGBA8888",
+	"size": {"w":1627,"h":299},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:ee7f6bd3ec9d363b18c5cdfbe35419a4:a4a8a1c79c862cadd6a8a822ace73710:2b370a58d9245dcb3f18a48ec75d8dcd$"
+}
+}

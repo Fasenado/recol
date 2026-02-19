@@ -1,0 +1,28 @@
+{"frames": {
+
+"fond-bleu.jpg":
+{
+	"frame": {"x":2,"y":2,"w":960,"h":333},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":333},
+	"sourceSize": {"w":960,"h":333}
+},
+"fond-rouge.jpg":
+{
+	"frame": {"x":2,"y":337,"w":960,"h":333},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":333},
+	"sourceSize": {"w":960,"h":333}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/spritejpg-mobile.jpg",
+	"format": "RGB888",
+	"size": {"w":1024,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:b4e9493e6da29240048a066d4017237b:9d99cc4c0f49eab6d78335d22be792fa:45bb44d2501e36b10f263da7d20d9738$"
+}
+}

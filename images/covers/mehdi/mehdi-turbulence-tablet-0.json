@@ -1,0 +1,116 @@
+{"frames": {
+
+"Silhouette_turbulence_00000.png":
+{
+	"frame": {"x":1,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00001.png":
+{
+	"frame": {"x":1,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00002.png":
+{
+	"frame": {"x":310,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00003.png":
+{
+	"frame": {"x":310,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00004.png":
+{
+	"frame": {"x":619,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00005.png":
+{
+	"frame": {"x":619,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00006.png":
+{
+	"frame": {"x":928,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00007.png":
+{
+	"frame": {"x":1237,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00008.png":
+{
+	"frame": {"x":1546,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00009.png":
+{
+	"frame": {"x":928,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00010.png":
+{
+	"frame": {"x":1237,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00011.png":
+{
+	"frame": {"x":1546,"y":712,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+},
+"Silhouette_turbulence_00012.png":
+{
+	"frame": {"x":1,"y":1,"w":307,"h":709},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":709},
+	"sourceSize": {"w":307,"h":709}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/mehdi-turbulence-tablet-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:6594ec7cb441291c38ca17a1e3b4ff15:88d0336e94b8d3a2e674f078af7857c4:1dd791cec96e84b38bb6104fd1aff31d$"
+}
+}

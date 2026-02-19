@@ -1,0 +1,52 @@
+{"frames": {
+
+"croix_0.png":
+{
+	"frame": {"x":531,"y":742,"w":528,"h":735},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":4,"w":528,"h":735},
+	"sourceSize": {"w":540,"h":768}
+},
+"croix_1.png":
+{
+	"frame": {"x":2,"y":742,"w":527,"h":737},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":4,"w":527,"h":737},
+	"sourceSize": {"w":540,"h":768}
+},
+"croix_2.png":
+{
+	"frame": {"x":1061,"y":2,"w":526,"h":735},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":4,"w":526,"h":735},
+	"sourceSize": {"w":540,"h":768}
+},
+"croix_3.png":
+{
+	"frame": {"x":532,"y":2,"w":527,"h":735},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":4,"w":527,"h":735},
+	"sourceSize": {"w":540,"h":768}
+},
+"croix_4.png":
+{
+	"frame": {"x":2,"y":2,"w":528,"h":738},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":1,"w":528,"h":738},
+	"sourceSize": {"w":540,"h":768}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/justice/sprite-desktop.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:3e8fefc66f3c20d315c4e662794e27a1:b7a0da7fca83420e89172dbec73bd869:602f77c739603c0327f603762a747fb6$"
+}
+}

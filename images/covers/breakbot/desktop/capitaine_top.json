@@ -1,0 +1,164 @@
+{"frames": {
+
+"capitaine_top_00000.png":
+{
+	"frame": {"x":1066,"y":2,"w":110,"h":161},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":59,"y":137,"w":110,"h":161},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00001.png":
+{
+	"frame": {"x":1023,"y":878,"w":214,"h":371},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":41,"w":214,"h":371},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00002.png":
+{
+	"frame": {"x":783,"y":878,"w":238,"h":422},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":10,"w":238,"h":422},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00003.png":
+{
+	"frame": {"x":2,"y":1316,"w":244,"h":437},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":0,"w":244,"h":437},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00004.png":
+{
+	"frame": {"x":248,"y":1316,"w":241,"h":437},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":0,"w":241,"h":437},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00005.png":
+{
+	"frame": {"x":2,"y":440,"w":258,"h":437},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":29,"y":0,"w":258,"h":437},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00006.png":
+{
+	"frame": {"x":803,"y":2,"w":261,"h":437},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":37,"y":0,"w":261,"h":437},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00007.png":
+{
+	"frame": {"x":270,"y":2,"w":265,"h":434},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":37,"y":1,"w":265,"h":434},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00008.png":
+{
+	"frame": {"x":2,"y":2,"w":266,"h":436},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":36,"y":1,"w":266,"h":436},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00009.png":
+{
+	"frame": {"x":537,"y":2,"w":264,"h":433},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":36,"y":2,"w":264,"h":433},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00010.png":
+{
+	"frame": {"x":537,"y":437,"w":261,"h":434},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":261,"h":434},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00011.png":
+{
+	"frame": {"x":270,"y":438,"w":259,"h":434},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":259,"h":434},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00012.png":
+{
+	"frame": {"x":800,"y":441,"w":255,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":255,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00013.png":
+{
+	"frame": {"x":531,"y":873,"w":250,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":250,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00014.png":
+{
+	"frame": {"x":262,"y":874,"w":247,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":247,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00015.png":
+{
+	"frame": {"x":2,"y":879,"w":245,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":245,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00016.png":
+{
+	"frame": {"x":491,"y":1311,"w":244,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":244,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00017.png":
+{
+	"frame": {"x":737,"y":1310,"w":243,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":243,"h":435},
+	"sourceSize": {"w":305,"h":437}
+},
+"capitaine_top_00018.png":
+{
+	"frame": {"x":982,"y":1302,"w":243,"h":435},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":35,"y":2,"w":243,"h":435},
+	"sourceSize": {"w":305,"h":437}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/desktop/capitaine_top.png",
+	"format": "RGBA8888",
+	"size": {"w":1241,"h":1769},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:bd641cb708a905c5c5f4e31f964316fd:1fe43753d73008d939160fdab22eb4d0:f10b225ad54526f8d92c3586871b948e$"
+}
+}

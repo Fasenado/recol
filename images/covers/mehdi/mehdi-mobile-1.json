@@ -1,0 +1,20 @@
+{"frames": {
+
+"I.png":
+{
+	"frame": {"x":1,"y":1,"w":65,"h":441},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":65,"h":441},
+	"sourceSize": {"w":65,"h":441}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/mehdi-mobile-1.png",
+	"format": "RGBA8888",
+	"size": {"w":128,"h":512},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:0e7811e3b265b15d054823404aaece0d:bbebf3feb74b3b8a381bda11630daa22:b1a8dd70b4428f6d35baf7cd60923faf$"
+}
+}

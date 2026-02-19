@@ -1,0 +1,236 @@
+{"frames": {
+
+"0000_chemisecol-gauche.png":
+{
+	"frame": {"x":277,"y":406,"w":266,"h":412},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":412},
+	"sourceSize": {"w":266,"h":412}
+},
+"0001_cheveux1.png":
+{
+	"frame": {"x":835,"y":718,"w":222,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":222,"h":167},
+	"sourceSize": {"w":222,"h":167}
+},
+"0002_nez.png":
+{
+	"frame": {"x":1059,"y":649,"w":67,"h":243},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":67,"h":243},
+	"sourceSize": {"w":67,"h":243}
+},
+"0003_visage.png":
+{
+	"frame": {"x":870,"y":2,"w":255,"h":301},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":255,"h":301},
+	"sourceSize": {"w":255,"h":301}
+},
+"0004_blanc.png":
+{
+	"frame": {"x":824,"y":718,"w":7,"h":7},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":7,"h":7},
+	"sourceSize": {"w":7,"h":7}
+},
+"0005_pupille.png":
+{
+	"frame": {"x":870,"y":305,"w":22,"h":21},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":22,"h":21},
+	"sourceSize": {"w":22,"h":21}
+},
+"0006_fond.png":
+{
+	"frame": {"x":435,"y":351,"w":63,"h":37},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":63,"h":37},
+	"sourceSize": {"w":63,"h":37}
+},
+"0007_blanc.png":
+{
+	"frame": {"x":236,"y":931,"w":9,"h":9},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":9,"h":9},
+	"sourceSize": {"w":9,"h":9}
+},
+"0008_pupille.png":
+{
+	"frame": {"x":2,"y":963,"w":26,"h":23},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":26,"h":23},
+	"sourceSize": {"w":26,"h":23}
+},
+"0009_fond.png":
+{
+	"frame": {"x":435,"y":351,"w":63,"h":37},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":63,"h":37},
+	"sourceSize": {"w":63,"h":37}
+},
+"0010_menton.png":
+{
+	"frame": {"x":983,"y":573,"w":141,"h":74},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":141,"h":74},
+	"sourceSize": {"w":141,"h":74}
+},
+"0011_bouche.png":
+{
+	"frame": {"x":975,"y":305,"w":155,"h":162},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":155,"h":162},
+	"sourceSize": {"w":155,"h":162}
+},
+"0012_dents.png":
+{
+	"frame": {"x":391,"y":904,"w":125,"h":57},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":57},
+	"sourceSize": {"w":125,"h":57}
+},
+"0013_rouage1.png":
+{
+	"frame": {"x":1000,"y":887,"w":49,"h":49},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":49,"h":49},
+	"sourceSize": {"w":49,"h":49}
+},
+"0014_rouage2.png":
+{
+	"frame": {"x":983,"y":649,"w":67,"h":67},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":67,"h":67},
+	"sourceSize": {"w":67,"h":67}
+},
+"0015_oreille.png":
+{
+	"frame": {"x":835,"y":887,"w":86,"h":99},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":86,"h":99},
+	"sourceSize": {"w":86,"h":99}
+},
+"0016_oreille.png":
+{
+	"frame": {"x":923,"y":887,"w":75,"h":99},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":8,"w":75,"h":99},
+	"sourceSize": {"w":76,"h":107}
+},
+"0017_cheveux2.png":
+{
+	"frame": {"x":545,"y":728,"w":288,"h":211},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":288,"h":211},
+	"sourceSize": {"w":288,"h":211}
+},
+"0018_joues.png":
+{
+	"frame": {"x":2,"y":820,"w":232,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":232,"h":141},
+	"sourceSize": {"w":232,"h":141}
+},
+"0019_cou4.png":
+{
+	"frame": {"x":391,"y":820,"w":146,"h":82},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":146,"h":82},
+	"sourceSize": {"w":147,"h":82}
+},
+"0020_cou3.png":
+{
+	"frame": {"x":975,"y":469,"w":150,"h":102},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":150,"h":102},
+	"sourceSize": {"w":150,"h":102}
+},
+"0021_cou2.png":
+{
+	"frame": {"x":236,"y":820,"w":153,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":153,"h":109},
+	"sourceSize": {"w":153,"h":109}
+},
+"0022_cou1.png":
+{
+	"frame": {"x":824,"y":619,"w":157,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":157,"h":97},
+	"sourceSize": {"w":157,"h":97}
+},
+"0023_chemisecol-droite.png":
+{
+	"frame": {"x":2,"y":406,"w":273,"h":412},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":273,"h":412},
+	"sourceSize": {"w":273,"h":412}
+},
+"0024_veste.png":
+{
+	"frame": {"x":435,"y":2,"w":433,"h":347},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":433,"h":347},
+	"sourceSize": {"w":433,"h":347}
+},
+"0025_bras.png":
+{
+	"frame": {"x":824,"y":351,"w":149,"h":266},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":266},
+	"sourceSize": {"w":149,"h":266}
+},
+"0026_fondcorps.png":
+{
+	"frame": {"x":2,"y":2,"w":431,"h":402},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":431,"h":402},
+	"sourceSize": {"w":431,"h":402}
+},
+"0027_fondvisage.png":
+{
+	"frame": {"x":545,"y":351,"w":277,"h":375},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":277,"h":375},
+	"sourceSize": {"w":277,"h":375}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/rita/tablet/fred.png",
+	"format": "RGBA8888",
+	"size": {"w":1132,"h":988},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:f9f9f4b491165212dd3d499157d85529:916ba526f198c8929bddcb875b649047:e4d62ff995d8914d78944fdded21f6ae$"
+}
+}

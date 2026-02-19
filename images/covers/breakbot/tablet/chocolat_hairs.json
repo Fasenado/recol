@@ -1,0 +1,76 @@
+{"frames": {
+
+"chocolat_hairs_00000.png":
+{
+	"frame": {"x":830,"y":135,"w":89,"h":100},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":24,"y":3,"w":89,"h":100},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00001.png":
+{
+	"frame": {"x":830,"y":2,"w":119,"h":131},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":0,"w":119,"h":131},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00002.png":
+{
+	"frame": {"x":696,"y":2,"w":132,"h":143},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":132,"h":143},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00003.png":
+{
+	"frame": {"x":141,"y":2,"w":137,"h":150},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":137,"h":150},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00004.png":
+{
+	"frame": {"x":2,"y":2,"w":137,"h":151},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":137,"h":151},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00005.png":
+{
+	"frame": {"x":280,"y":2,"w":137,"h":149},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":137,"h":149},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00006.png":
+{
+	"frame": {"x":419,"y":2,"w":137,"h":149},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":137,"h":149},
+	"sourceSize": {"w":137,"h":153}
+},
+"chocolat_hairs_00007.png":
+{
+	"frame": {"x":558,"y":2,"w":136,"h":148},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":5,"w":136,"h":148},
+	"sourceSize": {"w":137,"h":153}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/tablet/chocolat_hairs.png",
+	"format": "RGBA8888",
+	"size": {"w":951,"h":237},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:1a78ec737eda33d9999c9df64711864e:ad5e723be48beca78ca1959836fb7f5a:e81fc481150b91b7c1d811d60d5dc4d1$"
+}
+}

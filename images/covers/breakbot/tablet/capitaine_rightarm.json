@@ -1,0 +1,124 @@
+{"frames": {
+
+"capitaine_rightarm_00000.png":
+{
+	"frame": {"x":2,"y":1483,"w":28,"h":55},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":41,"y":17,"w":28,"h":55},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00001.png":
+{
+	"frame": {"x":89,"y":509,"w":60,"h":181},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":6,"w":60,"h":181},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00002.png":
+{
+	"frame": {"x":89,"y":267,"w":69,"h":240},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":69,"h":240},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00003.png":
+{
+	"frame": {"x":89,"y":2,"w":73,"h":263},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":2,"w":73,"h":263},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00004.png":
+{
+	"frame": {"x":81,"y":1309,"w":77,"h":269},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":77,"h":269},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00005.png":
+{
+	"frame": {"x":2,"y":904,"w":78,"h":269},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":2,"w":78,"h":269},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00006.png":
+{
+	"frame": {"x":2,"y":304,"w":85,"h":292},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":85,"h":292},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00007.png":
+{
+	"frame": {"x":2,"y":2,"w":85,"h":300},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":1,"w":85,"h":300},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00008.png":
+{
+	"frame": {"x":2,"y":598,"w":79,"h":304},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":1,"w":79,"h":304},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00009.png":
+{
+	"frame": {"x":83,"y":692,"w":78,"h":307},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":0,"w":78,"h":307},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00010.png":
+{
+	"frame": {"x":82,"y":1001,"w":77,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":77,"h":306},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00011.png":
+{
+	"frame": {"x":2,"y":1175,"w":77,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":0,"w":77,"h":306},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00012.png":
+{
+	"frame": {"x":2,"y":1580,"w":76,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":0,"w":76,"h":306},
+	"sourceSize": {"w":98,"h":307}
+},
+"capitaine_rightarm_00013.png":
+{
+	"frame": {"x":80,"y":1580,"w":76,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":0,"w":76,"h":306},
+	"sourceSize": {"w":98,"h":307}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/tablet/capitaine_rightarm.png",
+	"format": "RGBA8888",
+	"size": {"w":164,"h":1888},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:c24c1e5ddd7b6fbc4a0fb8211f20b146:fc0a968c00d6ebbe9eeb47c11a74cf07:e7d0377adb383fd8bc37281f3694e76a$"
+}
+}

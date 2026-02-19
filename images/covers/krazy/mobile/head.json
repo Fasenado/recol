@@ -1,0 +1,92 @@
+{"frames": {
+
+"cache-tete.png":
+{
+	"frame": {"x":585,"y":1,"w":340,"h":144},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":340,"h":144},
+	"sourceSize": {"w":340,"h":144}
+},
+"morceau-01-after.png":
+{
+	"frame": {"x":585,"y":473,"w":180,"h":118},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":118},
+	"sourceSize": {"w":180,"h":118}
+},
+"morceau-01-before.png":
+{
+	"frame": {"x":767,"y":473,"w":180,"h":118},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":118},
+	"sourceSize": {"w":180,"h":118}
+},
+"morceau-02-after.png":
+{
+	"frame": {"x":585,"y":213,"w":184,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":184,"h":128},
+	"sourceSize": {"w":184,"h":128}
+},
+"morceau-02-before.png":
+{
+	"frame": {"x":585,"y":343,"w":184,"h":128},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":184,"h":128},
+	"sourceSize": {"w":184,"h":128}
+},
+"oeil-droit.png":
+{
+	"frame": {"x":776,"y":147,"w":170,"h":103},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":170,"h":103},
+	"sourceSize": {"w":170,"h":103}
+},
+"oeil-gauche.png":
+{
+	"frame": {"x":771,"y":324,"w":161,"h":114},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":114},
+	"sourceSize": {"w":161,"h":114}
+},
+"sourcil-droit.png":
+{
+	"frame": {"x":585,"y":147,"w":189,"h":64},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":189,"h":64},
+	"sourceSize": {"w":189,"h":64}
+},
+"sourcil-gauche.png":
+{
+	"frame": {"x":771,"y":252,"w":177,"h":70},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":177,"h":70},
+	"sourceSize": {"w":177,"h":70}
+},
+"tete.png":
+{
+	"frame": {"x":1,"y":1,"w":582,"h":616},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":582,"h":616},
+	"sourceSize": {"w":582,"h":616}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/krazy/mobile/head.png",
+	"format": "RGBA8888",
+	"size": {"w":949,"h":618},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:17ca5d2e4d48081ea39b936845e2b17e:9dfd9a96a4418ef55c8ff299a5c13ccc:a16880a39da73737aee6c5553acae133$"
+}
+}

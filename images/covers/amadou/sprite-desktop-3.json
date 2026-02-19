@@ -1,0 +1,28 @@
+{"frames": {
+
+"Ombre 3.png":
+{
+	"frame": {"x":2,"y":2,"w":1005,"h":1005},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1005,"h":1005},
+	"sourceSize": {"w":1005,"h":1005}
+},
+"Rond 1.png":
+{
+	"frame": {"x":1009,"y":2,"w":529,"h":529},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":529,"h":529},
+	"sourceSize": {"w":529,"h":529}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/amadou/sprite-desktop-3.png",
+	"format": "RGBA8888",
+	"size": {"w":1540,"h":1009},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:083da83eaa784282b618d6c63d93a5c4:5f6cb5d78581c401669881e8cd8e95b2:a7307fdb2af6adb7aa305fbc29671c4d$"
+}
+}

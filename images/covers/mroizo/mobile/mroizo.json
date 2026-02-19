@@ -1,0 +1,108 @@
+{"frames": {
+
+"caisse.png":
+{
+	"frame": {"x":2,"y":440,"w":220,"h":58},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":220,"h":58},
+	"sourceSize": {"w":220,"h":62}
+},
+"horizon.jpg":
+{
+	"frame": {"x":2,"y":2,"w":960,"h":352},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":352},
+	"sourceSize": {"w":960,"h":352}
+},
+"nuage1.png":
+{
+	"frame": {"x":964,"y":243,"w":118,"h":52},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":118,"h":52},
+	"sourceSize": {"w":118,"h":52}
+},
+"nuage2.png":
+{
+	"frame": {"x":964,"y":196,"w":131,"h":45},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":131,"h":45},
+	"sourceSize": {"w":131,"h":45}
+},
+"nuage3.png":
+{
+	"frame": {"x":964,"y":107,"w":152,"h":69},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":69},
+	"sourceSize": {"w":152,"h":69}
+},
+"nuage4.png":
+{
+	"frame": {"x":964,"y":297,"w":104,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":82},
+	"sourceSize": {"w":104,"h":82}
+},
+"nuage5.png":
+{
+	"frame": {"x":964,"y":2,"w":174,"h":103},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":174,"h":103},
+	"sourceSize": {"w":174,"h":103}
+},
+"ombre.png":
+{
+	"frame": {"x":224,"y":440,"w":224,"h":20},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":224,"h":20},
+	"sourceSize": {"w":224,"h":20}
+},
+"roue-back.png":
+{
+	"frame": {"x":964,"y":178,"w":145,"h":16},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":31,"y":0,"w":145,"h":16},
+	"sourceSize": {"w":220,"h":62}
+},
+"roue1.png":
+{
+	"frame": {"x":1097,"y":196,"w":35,"h":35},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":35,"h":35},
+	"sourceSize": {"w":35,"h":35}
+},
+"roue2.png":
+{
+	"frame": {"x":1097,"y":233,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":30},
+	"sourceSize": {"w":30,"h":30}
+},
+"route.png":
+{
+	"frame": {"x":2,"y":356,"w":960,"h":82},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":82},
+	"sourceSize": {"w":960,"h":90}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mroizo/mobile/mroizo.png",
+	"format": "RGBA8888",
+	"size": {"w":1140,"h":500},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:d855d414e51dc1ce68701633d2a64c30:73721d292f72f6caa8639043e1f2bbd2:f32a41a88dc5cdb0b344746d2c231020$"
+}
+}

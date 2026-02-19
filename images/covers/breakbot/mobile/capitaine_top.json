@@ -1,0 +1,164 @@
+{"frames": {
+
+"capitaine_top_00000.png":
+{
+	"frame": {"x":1027,"y":432,"w":51,"h":78},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":30,"y":69,"w":51,"h":78},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00001.png":
+{
+	"frame": {"x":1043,"y":2,"w":107,"h":178},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":20,"w":107,"h":178},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00002.png":
+{
+	"frame": {"x":1027,"y":221,"w":120,"h":209},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":5,"w":120,"h":209},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00003.png":
+{
+	"frame": {"x":780,"y":221,"w":122,"h":219},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":122,"h":219},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00004.png":
+{
+	"frame": {"x":904,"y":221,"w":121,"h":219},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":121,"h":219},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00005.png":
+{
+	"frame": {"x":2,"y":220,"w":129,"h":219},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":129,"h":219},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00006.png":
+{
+	"frame": {"x":133,"y":220,"w":130,"h":218},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":0,"w":130,"h":218},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00007.png":
+{
+	"frame": {"x":138,"y":2,"w":132,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":19,"y":1,"w":132,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00008.png":
+{
+	"frame": {"x":2,"y":2,"w":134,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":1,"w":134,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00009.png":
+{
+	"frame": {"x":272,"y":2,"w":132,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":1,"w":132,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00010.png":
+{
+	"frame": {"x":265,"y":220,"w":132,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":132,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00011.png":
+{
+	"frame": {"x":406,"y":2,"w":131,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":131,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00012.png":
+{
+	"frame": {"x":399,"y":220,"w":128,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":128,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00013.png":
+{
+	"frame": {"x":539,"y":2,"w":126,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":126,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00014.png":
+{
+	"frame": {"x":529,"y":220,"w":124,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":124,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00015.png":
+{
+	"frame": {"x":667,"y":2,"w":124,"h":216},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":124,"h":216},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00016.png":
+{
+	"frame": {"x":655,"y":220,"w":123,"h":217},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":123,"h":217},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00017.png":
+{
+	"frame": {"x":793,"y":2,"w":123,"h":217},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":123,"h":217},
+	"sourceSize": {"w":153,"h":219}
+},
+"capitaine_top_00018.png":
+{
+	"frame": {"x":918,"y":2,"w":123,"h":217},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":1,"w":123,"h":217},
+	"sourceSize": {"w":153,"h":219}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/mobile/capitaine_top.png",
+	"format": "RGBA8888",
+	"size": {"w":1152,"h":512},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:bd641cb708a905c5c5f4e31f964316fd:1fe43753d73008d939160fdab22eb4d0:f10b225ad54526f8d92c3586871b948e$"
+}
+}

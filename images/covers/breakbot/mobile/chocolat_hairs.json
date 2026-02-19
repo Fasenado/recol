@@ -1,0 +1,76 @@
+{"frames": {
+
+"chocolat_hairs_00000.png":
+{
+	"frame": {"x":582,"y":2,"w":55,"h":60},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":14,"y":2,"w":55,"h":60},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00001.png":
+{
+	"frame": {"x":508,"y":2,"w":72,"h":79},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":0,"w":72,"h":79},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00002.png":
+{
+	"frame": {"x":426,"y":2,"w":80,"h":86},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":80,"h":86},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00003.png":
+{
+	"frame": {"x":2,"y":2,"w":83,"h":90},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":83,"h":90},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00004.png":
+{
+	"frame": {"x":87,"y":2,"w":83,"h":90},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":83,"h":90},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00005.png":
+{
+	"frame": {"x":172,"y":2,"w":83,"h":90},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":83,"h":90},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00006.png":
+{
+	"frame": {"x":257,"y":2,"w":83,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":83,"h":89},
+	"sourceSize": {"w":83,"h":92}
+},
+"chocolat_hairs_00007.png":
+{
+	"frame": {"x":342,"y":2,"w":82,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":3,"w":82,"h":89},
+	"sourceSize": {"w":83,"h":92}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/mobile/chocolat_hairs.png",
+	"format": "RGBA8888",
+	"size": {"w":639,"h":94},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:1a78ec737eda33d9999c9df64711864e:ad5e723be48beca78ca1959836fb7f5a:e81fc481150b91b7c1d811d60d5dc4d1$"
+}
+}

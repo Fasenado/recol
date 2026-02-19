@@ -1,0 +1,28 @@
+{"frames": {
+
+"Silhouette_turbulence_00010.png":
+{
+	"frame": {"x":1,"y":1,"w":369,"h":851},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":369,"h":851},
+	"sourceSize": {"w":369,"h":851}
+},
+"Silhouette_turbulence_00011.png":
+{
+	"frame": {"x":372,"y":1,"w":369,"h":851},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":369,"h":851},
+	"sourceSize": {"w":369,"h":851}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/mehdi-turbulence-desktop-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:6594ec7cb441291c38ca17a1e3b4ff15:88d0336e94b8d3a2e674f078af7857c4:1dd791cec96e84b38bb6104fd1aff31d$"
+}
+}

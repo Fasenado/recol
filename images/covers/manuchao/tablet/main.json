@@ -1,0 +1,220 @@
+{"frames": {
+
+"cloud1.png":
+{
+	"frame": {"x":902,"y":821,"w":231,"h":155},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":231,"h":155},
+	"sourceSize": {"w":231,"h":155}
+},
+"cloud2.png":
+{
+	"frame": {"x":587,"y":821,"w":313,"h":178},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":313,"h":178},
+	"sourceSize": {"w":313,"h":178}
+},
+"decoration-red.png":
+{
+	"frame": {"x":527,"y":816,"w":28,"h":35},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":28,"h":35},
+	"sourceSize": {"w":31,"h":35}
+},
+"decoration-white1.png":
+{
+	"frame": {"x":519,"y":769,"w":21,"h":45},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":21,"h":45},
+	"sourceSize": {"w":22,"h":46}
+},
+"decoration-white2.png":
+{
+	"frame": {"x":519,"y":715,"w":15,"h":52},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":15,"h":52},
+	"sourceSize": {"w":15,"h":52}
+},
+"decoration-white3.png":
+{
+	"frame": {"x":519,"y":661,"w":23,"h":52},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":52},
+	"sourceSize": {"w":23,"h":52}
+},
+"dot-1.png":
+{
+	"frame": {"x":589,"y":703,"w":7,"h":8},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":5,"w":7,"h":8},
+	"sourceSize": {"w":19,"h":19}
+},
+"dot-2.png":
+{
+	"frame": {"x":536,"y":757,"w":8,"h":7},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":6,"w":8,"h":7},
+	"sourceSize": {"w":19,"h":19}
+},
+"dot-3.png":
+{
+	"frame": {"x":589,"y":694,"w":8,"h":7},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":6,"w":8,"h":7},
+	"sourceSize": {"w":19,"h":19}
+},
+"manuchao.png":
+{
+	"frame": {"x":661,"y":2,"w":491,"h":817},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":491,"h":817},
+	"sourceSize": {"w":491,"h":817}
+},
+"moon.png":
+{
+	"frame": {"x":343,"y":661,"w":174,"h":212},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":174,"h":212},
+	"sourceSize": {"w":174,"h":212}
+},
+"pattern.png":
+{
+	"frame": {"x":2,"y":2,"w":657,"h":657},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":657,"h":657},
+	"sourceSize": {"w":657,"h":657}
+},
+"plane.png":
+{
+	"frame": {"x":536,"y":715,"w":41,"h":40},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":41,"h":40},
+	"sourceSize": {"w":41,"h":40}
+},
+"rain.png":
+{
+	"frame": {"x":519,"y":816,"w":6,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":6,"h":43},
+	"sourceSize": {"w":6,"h":43}
+},
+"snow.png":
+{
+	"frame": {"x":542,"y":789,"w":26,"h":24},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":3,"w":26,"h":24},
+	"sourceSize": {"w":30,"h":30}
+},
+"star-1.png":
+{
+	"frame": {"x":574,"y":701,"w":13,"h":10},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":13,"h":10},
+	"sourceSize": {"w":13,"h":13}
+},
+"star-2.png":
+{
+	"frame": {"x":559,"y":701,"w":13,"h":11},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":13,"h":11},
+	"sourceSize": {"w":13,"h":13}
+},
+"star-3.png":
+{
+	"frame": {"x":544,"y":701,"w":13,"h":12},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":13,"h":12},
+	"sourceSize": {"w":13,"h":13}
+},
+"star.png":
+{
+	"frame": {"x":579,"y":713,"w":15,"h":17},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":15,"h":17},
+	"sourceSize": {"w":15,"h":17}
+},
+"sun.png":
+{
+	"frame": {"x":2,"y":661,"w":339,"h":330},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":339,"h":330},
+	"sourceSize": {"w":339,"h":339}
+},
+"ticker-temperature.png":
+{
+	"frame": {"x":579,"y":732,"w":7,"h":16},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":7,"h":16},
+	"sourceSize": {"w":7,"h":16}
+},
+"ticker-time.png":
+{
+	"frame": {"x":570,"y":789,"w":19,"h":19},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":19,"h":19},
+	"sourceSize": {"w":19,"h":19}
+},
+"ticker-weather-night.png":
+{
+	"frame": {"x":557,"y":815,"w":28,"h":31},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":28,"h":31},
+	"sourceSize": {"w":28,"h":31}
+},
+"ticker-weather-rainy.png":
+{
+	"frame": {"x":544,"y":661,"w":37,"h":38},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":37,"h":38},
+	"sourceSize": {"w":37,"h":38}
+},
+"ticker-weather-snowy.png":
+{
+	"frame": {"x":546,"y":757,"w":31,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":30},
+	"sourceSize": {"w":31,"h":30}
+},
+"ticker-weather-sunny.png":
+{
+	"frame": {"x":583,"y":661,"w":31,"h":31},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":31,"h":31},
+	"sourceSize": {"w":31,"h":31}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/manuchao/tablet/main.png",
+	"format": "RGBA8888",
+	"size": {"w":1154,"h":1001},
+	"scale": "0.9375",
+	"smartupdate": "$TexturePacker:SmartUpdate:aa19f686a6b0e84d14078db82847919c:dc6cc4413bafe1e9a1604cbfeae657d0:535436d3b4b8acceac19278eadc6b40b$"
+}
+}

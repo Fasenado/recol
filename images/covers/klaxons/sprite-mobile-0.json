@@ -1,0 +1,44 @@
+{"frames": {
+
+"etoile.png":
+{
+	"frame": {"x":874,"y":2,"w":67,"h":67},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":67,"h":67},
+	"sourceSize": {"w":67,"h":67}
+},
+"lumiere.png":
+{
+	"frame": {"x":2,"y":2,"w":870,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":870,"h":540},
+	"sourceSize": {"w":960,"h":540}
+},
+"ombre.png":
+{
+	"frame": {"x":2,"y":544,"w":334,"h":292},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":334,"h":292},
+	"sourceSize": {"w":334,"h":292}
+},
+"reflet.png":
+{
+	"frame": {"x":338,"y":544,"w":562,"h":283},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":562,"h":283},
+	"sourceSize": {"w":562,"h":283}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/klaxons/sprite-mobile-0.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:e07e25ee9aa460473a8617823115fda7:b00de2666c77cf50b2dab8bc0105e32a:cfde97bf0af3dcb53a3bc32d2f7a1132$"
+}
+}

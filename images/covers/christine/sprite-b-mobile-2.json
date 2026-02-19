@@ -1,0 +1,28 @@
+{"frames": {
+
+"light-pink-2.png":
+{
+	"frame": {"x":2,"y":387,"w":374,"h":376},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":5,"w":374,"h":376},
+	"sourceSize": {"w":387,"h":385}
+},
+"light-yellow.png":
+{
+	"frame": {"x":2,"y":2,"w":380,"h":383},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":380,"h":383},
+	"sourceSize": {"w":386,"h":385}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/christine/sprite-b-mobile-2.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:bbc45dc36952f9331bbece9487005117:32a5f6193e03bd45773430de6b894d34:014ac66c11005c05aa0487fcf71d350e$"
+}
+}

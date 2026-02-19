@@ -1,0 +1,28 @@
+{"frames": {
+
+"normal_1.png":
+{
+	"frame": {"x":2,"y":2,"w":1053,"h":190},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1053,"h":190},
+	"sourceSize": {"w":1053,"h":190}
+},
+"normal_2.png":
+{
+	"frame": {"x":2,"y":194,"w":728,"h":284},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":728,"h":284},
+	"sourceSize": {"w":728,"h":284}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/titles/normal_title.png",
+	"format": "RGBA8888",
+	"size": {"w":1057,"h":480},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:ab7a5ec64d9831a2e0fd17201da6fc66:4da4d762445e6d98eff54fe1b678379f:df1633b94b4c47f4df59d62c68934e60$"
+}
+}

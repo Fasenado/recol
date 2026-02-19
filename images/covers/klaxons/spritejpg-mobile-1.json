@@ -1,0 +1,20 @@
+{"frames": {
+
+"flare1.jpg":
+{
+	"frame": {"x":2,"y":2,"w":506,"h":532},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":532},
+	"sourceSize": {"w":506,"h":532}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/klaxons/spritejpg-mobile-1.jpg",
+	"format": "RGB888",
+	"size": {"w":512,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:b730ee4e62ba3b0fd66f836c5e086380:def22e88ce9a33e515aa535d656c1dac:a886e074a8daf9d0ea7637a154f597f2$"
+}
+}

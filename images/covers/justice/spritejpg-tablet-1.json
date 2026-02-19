@@ -1,0 +1,20 @@
+{"frames": {
+
+"wiggle_8.jpg":
+{
+	"frame": {"x":2,"y":2,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/justice/spritejpg-tablet-1.jpg",
+	"format": "RGB888",
+	"size": {"w":512,"h":1024},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:05ee910a69dff1460a3467da3ec95638:78d17bfae16315f58c17e80cc9a039ad:a886e074a8daf9d0ea7637a154f597f2$"
+}
+}

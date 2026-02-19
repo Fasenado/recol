@@ -1,0 +1,60 @@
+{"frames": {
+
+"1.png":
+{
+	"frame": {"x":1,"y":1,"w":2500,"h":936},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":2500,"h":936},
+	"sourceSize": {"w":2500,"h":936}
+},
+"2.png":
+{
+	"frame": {"x":2503,"y":1,"w":1183,"h":438},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1183,"h":438},
+	"sourceSize": {"w":1183,"h":438}
+},
+"3.png":
+{
+	"frame": {"x":2503,"y":441,"w":531,"h":441},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":531,"h":441},
+	"sourceSize": {"w":531,"h":441}
+},
+"4.png":
+{
+	"frame": {"x":3036,"y":441,"w":896,"h":382},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":896,"h":382},
+	"sourceSize": {"w":896,"h":382}
+},
+"5.png":
+{
+	"frame": {"x":3036,"y":825,"w":207,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":207,"h":196},
+	"sourceSize": {"w":207,"h":196}
+},
+"6.png":
+{
+	"frame": {"x":3245,"y":825,"w":140,"h":178},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":140,"h":178},
+	"sourceSize": {"w":140,"h":178}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/sprite-desktop-0.png",
+	"format": "RGBA8888",
+	"size": {"w":4096,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:37026f32b63e8584f036dd15ae06b2df:88890d8c3b595d575a5cd0beca67b159:d33d03376c548cc432d7beebd453eedb$"
+}
+}

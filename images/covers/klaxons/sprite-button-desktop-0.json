@@ -1,0 +1,28 @@
+{"frames": {
+
+"bouton-cligno.png":
+{
+	"frame": {"x":2,"y":2,"w":116,"h":116},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":116},
+	"sourceSize": {"w":116,"h":116}
+},
+"bouton-enfonce.png":
+{
+	"frame": {"x":120,"y":2,"w":116,"h":116},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":116},
+	"sourceSize": {"w":116,"h":116}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/klaxons/sprite-button-desktop-0.png",
+	"format": "RGBA8888",
+	"size": {"w":238,"h":120},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:38f94b349b16ebc53d99d000312c94ae:8c5f9febb2a5b6c1cbc16a64110bca46:3b5b45327a46787a6fea42db5aa5db4b$"
+}
+}

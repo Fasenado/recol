@@ -1,0 +1,60 @@
+{"frames": {
+
+"1.png":
+{
+	"frame": {"x":1,"y":1,"w":1250,"h":468},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1250,"h":468},
+	"sourceSize": {"w":1250,"h":468}
+},
+"2.png":
+{
+	"frame": {"x":1253,"y":1,"w":592,"h":219},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":592,"h":219},
+	"sourceSize": {"w":592,"h":219}
+},
+"3.png":
+{
+	"frame": {"x":1253,"y":222,"w":266,"h":221},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":266,"h":221},
+	"sourceSize": {"w":266,"h":221}
+},
+"4.png":
+{
+	"frame": {"x":1521,"y":222,"w":448,"h":191},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":448,"h":191},
+	"sourceSize": {"w":448,"h":191}
+},
+"5.png":
+{
+	"frame": {"x":1847,"y":1,"w":104,"h":98},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":104,"h":98},
+	"sourceSize": {"w":104,"h":98}
+},
+"6.png":
+{
+	"frame": {"x":1971,"y":1,"w":70,"h":89},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":89},
+	"sourceSize": {"w":70,"h":89}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/mehdi/sprite-mobile-0.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":512},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:37026f32b63e8584f036dd15ae06b2df:88890d8c3b595d575a5cd0beca67b159:d33d03376c548cc432d7beebd453eedb$"
+}
+}

@@ -1,0 +1,20 @@
+{"frames": {
+
+"cassure.png":
+{
+	"frame": {"x":2,"y":2,"w":621,"h":536},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":621,"h":536},
+	"sourceSize": {"w":621,"h":536}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/klaxons/sprite-desktop-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:e07e25ee9aa460473a8617823115fda7:b00de2666c77cf50b2dab8bc0105e32a:cfde97bf0af3dcb53a3bc32d2f7a1132$"
+}
+}

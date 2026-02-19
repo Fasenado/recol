@@ -1,0 +1,52 @@
+{"frames": {
+
+"Mec1.png":
+{
+	"frame": {"x":430,"y":544,"w":234,"h":341},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":234,"h":341},
+	"sourceSize": {"w":234,"h":341}
+},
+"Mec1_Ombre.png":
+{
+	"frame": {"x":666,"y":544,"w":248,"h":329},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":248,"h":329},
+	"sourceSize": {"w":248,"h":329}
+},
+"Mec2.png":
+{
+	"frame": {"x":2,"y":544,"w":207,"h":367},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":207,"h":367},
+	"sourceSize": {"w":207,"h":367}
+},
+"Mec2_Ombre.png":
+{
+	"frame": {"x":211,"y":544,"w":217,"h":361},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":217,"h":361},
+	"sourceSize": {"w":217,"h":361}
+},
+"vignettage2.png":
+{
+	"frame": {"x":2,"y":2,"w":960,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":960,"h":540},
+	"sourceSize": {"w":960,"h":540}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/london/sprite-mobile-1.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:344a6bf7e97f9fe1fdf7fd5907556870:614db6ea2e9dc37a83c6d93a62256000:1521a68562e41e2de65193c7c7122c6a$"
+}
+}

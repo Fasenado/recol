@@ -1,0 +1,148 @@
+{"frames": {
+
+"woman_rightarm_00000.png":
+{
+	"frame": {"x":1012,"y":274,"w":79,"h":88},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":64,"y":41,"w":79,"h":88},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00001.png":
+{
+	"frame": {"x":1421,"y":2,"w":178,"h":201},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":28,"y":14,"w":178,"h":201},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00002.png":
+{
+	"frame": {"x":1217,"y":2,"w":202,"h":243},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":16,"y":5,"w":202,"h":243},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00003.png":
+{
+	"frame": {"x":1012,"y":2,"w":203,"h":270},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":11,"y":1,"w":203,"h":270},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00004.png":
+{
+	"frame": {"x":836,"y":2,"w":174,"h":306},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":0,"w":174,"h":306},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00005.png":
+{
+	"frame": {"x":696,"y":2,"w":138,"h":326},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":1,"w":138,"h":326},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00006.png":
+{
+	"frame": {"x":583,"y":2,"w":111,"h":335},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":1,"w":111,"h":335},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00007.png":
+{
+	"frame": {"x":493,"y":2,"w":88,"h":345},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":88,"h":345},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00008.png":
+{
+	"frame": {"x":422,"y":2,"w":69,"h":354},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":69,"h":354},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00009.png":
+{
+	"frame": {"x":364,"y":2,"w":56,"h":358},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":56,"h":358},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00010.png":
+{
+	"frame": {"x":316,"y":2,"w":46,"h":361},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":2,"w":46,"h":361},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00011.png":
+{
+	"frame": {"x":269,"y":2,"w":45,"h":362},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":8,"y":2,"w":45,"h":362},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00012.png":
+{
+	"frame": {"x":219,"y":2,"w":48,"h":363},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":2,"w":48,"h":363},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00013.png":
+{
+	"frame": {"x":166,"y":2,"w":51,"h":363},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":51,"h":363},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00014.png":
+{
+	"frame": {"x":112,"y":2,"w":52,"h":364},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":52,"h":364},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00015.png":
+{
+	"frame": {"x":2,"y":2,"w":53,"h":364},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":53,"h":364},
+	"sourceSize": {"w":218,"h":367}
+},
+"woman_rightarm_00016.png":
+{
+	"frame": {"x":57,"y":2,"w":53,"h":364},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":53,"h":364},
+	"sourceSize": {"w":218,"h":367}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/breakbot/tablet/woman_rightarm.png",
+	"format": "RGBA8888",
+	"size": {"w":1601,"h":368},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:19c74cb5ed8211050abdfb2ae4d8fa55:93d0cb123cdf456f449a664ac7884ea8:8eeac79dff680e3e749de9891fcc07b8$"
+}
+}

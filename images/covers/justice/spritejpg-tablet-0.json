@@ -1,0 +1,76 @@
+{"frames": {
+
+"wiggle_0.jpg":
+{
+	"frame": {"x":2,"y":2,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_1.jpg":
+{
+	"frame": {"x":2,"y":697,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_2.jpg":
+{
+	"frame": {"x":479,"y":2,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_3.jpg":
+{
+	"frame": {"x":956,"y":2,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_4.jpg":
+{
+	"frame": {"x":1433,"y":2,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_5.jpg":
+{
+	"frame": {"x":479,"y":697,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_6.jpg":
+{
+	"frame": {"x":956,"y":697,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+},
+"wiggle_7.jpg":
+{
+	"frame": {"x":1433,"y":697,"w":475,"h":693},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":475,"h":693},
+	"sourceSize": {"w":475,"h":693}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "images/covers/justice/spritejpg-tablet-0.jpg",
+	"format": "RGB888",
+	"size": {"w":2048,"h":2048},
+	"scale": "0.83333",
+	"smartupdate": "$TexturePacker:SmartUpdate:05ee910a69dff1460a3467da3ec95638:78d17bfae16315f58c17e80cc9a039ad:a886e074a8daf9d0ea7637a154f597f2$"
+}
+}
